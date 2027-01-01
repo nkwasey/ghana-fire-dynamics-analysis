@@ -342,7 +342,11 @@ The repository includes the study boundaries, reference geography and 370 annual
 
 ## 13. Citation
 
-Please cite [*Ghana Fire Dynamics Analysis*](https://github.com/nkwasey/ghana-fire-dynamics-analysis), version `1.0.0`, by Ghana Fire Dynamics Analysis contributors. The [software citation record](CITATION.cff) lists the repository and version. Identify the exact release or commit used and cite the [source datasets](docs/data_sources.md#references) separately. Record retrieval dates for the active-fire observations.
+Sey, N. E. N. (2027). *Ghana Fire Dynamics Analysis* (Version 1.0.0) [Computer software]. GitHub. https://github.com/nkwasey/ghana-fire-dynamics-analysis/releases/tag/v1.0.0
+
+The [software citation record](CITATION.cff) identifies [Nana Ekow Nkwa Sey](https://orcid.org/0000-0001-8143-3825) as the author of version `1.0.0`.
+
+Identify the exact release or commit used and cite the [source datasets](docs/data_sources.md#references) separately. Record retrieval dates for the active-fire observations.
 
 ## 14. Licence
 

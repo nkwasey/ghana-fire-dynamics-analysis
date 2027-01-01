@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.13,<3.14"
 license = "BSD-3-Clause"
 license-files = ["LICENSE"]
-authors = [{ name = "Ghana Fire Dynamics Analysis contributors" }]
+authors = [{ name = "Nana Ekow Nkwa Sey" }]
 
 classifiers = [
   "Programming Language :: Python :: 3",

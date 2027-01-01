@@ -20,7 +20,7 @@ requires-python = ">=3.13,<3.14"
 license = "BSD-3-Clause"
 license-files = ["LICENSE"]
 authors = [
-  { name = "mv_firms_panels contributors" }
+  { name = "Nana Ekow Nkwa Sey" }
 ]
 keywords = ["FIRMS", "VIIRS", "MODIS", "geopandas", "active fire", "panel"]
 classifiers = [

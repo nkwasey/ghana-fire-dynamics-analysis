@@ -3,8 +3,11 @@ message: "Please cite this software when using the analysis workflow."
 title: Ghana Fire Dynamics Analysis
 type: software
 version: "1.0.0"
+date-released: "2027-01-01"
 authors:
-  - name: "Ghana Fire Dynamics Analysis contributors"
+  - family-names: "Sey"
+    given-names: "Nana Ekow Nkwa"
+    orcid: "https://orcid.org/0000-0001-8143-3825"
 repository-code: "https://github.com/nkwasey/ghana-fire-dynamics-analysis"
 url: "https://nkwasey.com/research/ghana-fires/observatory/index.html"
 license: BSD-3-Clause

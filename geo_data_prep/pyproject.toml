@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "geo_data_prep_stage1"
 version = "1.0.0"
+authors = [{ name = "Nana Ekow Nkwa Sey" }]
 description = "District-to-zone assignment and whole-district reporting boundaries"
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
