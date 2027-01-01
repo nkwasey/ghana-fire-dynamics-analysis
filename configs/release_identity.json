@@ -1,0 +1,9 @@
+{
+  "schema": "rp1-source-revision-v1",
+  "software_version": "1.0.0",
+  "source_revision": "obj1-1.0.0",
+  "issue_date": "2026-12-24",
+  "release_kind": "source",
+  "scientific_results_included": false,
+  "execution_evidence_delivery": "separate_result_bundle"
+}

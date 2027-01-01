@@ -1,0 +1,1605 @@
+{
+  "files": {
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2001_ext.csv": {
+      "bytes": 13878,
+      "sha256": "9fdfe93402fadf961aefa68b044605425f488013601ef354466b0529f807eaa6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2002_ext.csv": {
+      "bytes": 14296,
+      "sha256": "13d3180ed644fbeeb9d3e3f90b0f24fee87224fa8b3a4e1c0b5b701d1ef2ea80"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2003_ext.csv": {
+      "bytes": 14413,
+      "sha256": "ec3b942956b0611710a0644d8d3d7492d9ba88c72984b9d1fa5bb2d34e2496f2"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2004_ext.csv": {
+      "bytes": 14289,
+      "sha256": "5ea77ca9c12d90b88e42b2df1d722d312c3da7206ce4b1b727aea0e1b660de1e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2005_ext.csv": {
+      "bytes": 14284,
+      "sha256": "7c92503834a8329a3daf3ca2e212e89d6412c9cc8b2da4385f1eae7e3fb3a7d4"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2006_ext.csv": {
+      "bytes": 14199,
+      "sha256": "9b6cefbfb4dff2a9a94352afa112426877e17655abf2db83426a2681c4fd6d55"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2007_ext.csv": {
+      "bytes": 14268,
+      "sha256": "8a1da5d3877862021b62a3841b531c8a87d7603e9b04f42474bdca9c256c5b36"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2008_ext.csv": {
+      "bytes": 14073,
+      "sha256": "3149b5ee3b0fcdd792ec8656bacd1e7ed85bd564abef7e6d300e5dff982110cd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2009_ext.csv": {
+      "bytes": 14164,
+      "sha256": "7aa0032f808885dc24c17f20b4eb90b16a3c29137129e7cef781dc425aa23ba1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2010_ext.csv": {
+      "bytes": 14313,
+      "sha256": "f4f41b44b83585f8dbd39cafd1ee4d101d46a723a08168cede4de3d6ae2f6cb0"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2011_ext.csv": {
+      "bytes": 14187,
+      "sha256": "0bd0d727d439fa79516cc36a7dd2f0c02bd64b4ac5ce628aca0a644fc102aafb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2012_ext.csv": {
+      "bytes": 14071,
+      "sha256": "fbfd1667cc5dfc3e99e5f1147d13ef5ca96059205a694ad638636fd94dd82def"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2013_ext.csv": {
+      "bytes": 14260,
+      "sha256": "2ff006c4e17f09dcc9df2eefe3de3572536c175d8496f0f0cafda4c617c54bfd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2014_ext.csv": {
+      "bytes": 14090,
+      "sha256": "02802d01513d0235b1123c43950cf01642c355551e1109cdd21bbcd6f4c18c94"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2015_ext.csv": {
+      "bytes": 14084,
+      "sha256": "96fd9ad456d2f7e0dcbed0cdf8018ca5e0fbb935bc79b05fec40e075cad7df1f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2016_ext.csv": {
+      "bytes": 14095,
+      "sha256": "8c99126d285e92ddf2f7a1870ed0137bbe6f90b2703aef12201db7b049a90359"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2017_ext.csv": {
+      "bytes": 14080,
+      "sha256": "4fadbe0b75d656d7b32b3b88009a2550d79da386bd0a2d8c1a63ec7e9c9b4628"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2018_ext.csv": {
+      "bytes": 14210,
+      "sha256": "d5584c2e0fc460941e64c54ceadf0b8f7377fb6349d72adbfbab50bed60c8a8a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2019_ext.csv": {
+      "bytes": 13979,
+      "sha256": "786354c960db05e8cc2ba2c1072d9db7a4140d9535fa28bc869b3c8a575cf2ed"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2020_ext.csv": {
+      "bytes": 14074,
+      "sha256": "fb915bc068328f4b811ca750009c841c2ca5682a713dc97bbb775fd608900acd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2021_ext.csv": {
+      "bytes": 14216,
+      "sha256": "fdc7f9df7ef6617dfcdedb5dff9b41ceac99c5b49410e1cb66a347fce2ef6f14"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2022_ext.csv": {
+      "bytes": 13970,
+      "sha256": "7b06b142a468729a0398f783cc03d35dcab83cd6cb01db6f8f15e9531b7b0729"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2023_ext.csv": {
+      "bytes": 14183,
+      "sha256": "faa34ad1bc69e8111f83acf1e12dc9e30ba8d5429d9b12f2ba917c5d3288b3de"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2001_2024_ext.csv": {
+      "bytes": 14176,
+      "sha256": "c41031a9cede09d3957aa29b6921066d3c26e472f8edfc17bf8833c4ac234287"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2012_ext.csv": {
+      "bytes": 12644,
+      "sha256": "6d031a272021a283800e86bcbdb3a281f8fd656fef254fd00305ac3164fb9ba9"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2013_ext.csv": {
+      "bytes": 12843,
+      "sha256": "f08359138615507a3dd8ee72716ef37020bc508b9c02f0c6e2f829baa649efcc"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2014_ext.csv": {
+      "bytes": 12667,
+      "sha256": "ad9c88dad105e9469422312f84251d86cb56fe9e063d72f602565376582071f8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2015_ext.csv": {
+      "bytes": 12558,
+      "sha256": "327a2fdd9365eebce3d414c02a78a6228441ea18cc80a48dbe506bb8582d42d5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2016_ext.csv": {
+      "bytes": 12675,
+      "sha256": "55c3a8d0a9a02ae05eafa13affd5045b2a1913ce64c3df2da4547f0301dbdc2b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2017_ext.csv": {
+      "bytes": 12669,
+      "sha256": "a66961dfe7b854f9af9b217ba2fd4352f2ba1fabe17fb07bec0dce972f846cb3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2018_ext.csv": {
+      "bytes": 12794,
+      "sha256": "4caca3f6c26af0131401a79cc626c82e93fd32343eb86e79a01eb285238655c4"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2019_ext.csv": {
+      "bytes": 12566,
+      "sha256": "9de0c132b30fe8a019d871f7b2f7b55eeecec2e30ec8b9f5a785f1bdcb605c64"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2020_ext.csv": {
+      "bytes": 12672,
+      "sha256": "0530e34a99d747c4da03ed1badbfdd2967b90881b4bba879c1c9c042aecde606"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2021_ext.csv": {
+      "bytes": 12806,
+      "sha256": "749c2f0ba361f595e88b3d7e570d348eaa3ed8e1a7ce931951b966a935357864"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2022_ext.csv": {
+      "bytes": 12564,
+      "sha256": "a99f2cb88ad94dd9b1adf725750641e22b132e53c0519870555ce937c6471170"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2023_ext.csv": {
+      "bytes": 12770,
+      "sha256": "435a92eec080598b61520e4443eae1ba01f67ce8b87515cbc0658d147b1f8c15"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_CZ_BA2012_2024_ext.csv": {
+      "bytes": 12649,
+      "sha256": "20c8dd0124b0e06d47c3b11589f97323e41554e2fd5efcc7f4c2950ccc2b7b2c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2001_ext.csv": {
+      "bytes": 14109,
+      "sha256": "3c061da05f28acc0612ec0e12edceb1225cc24837e5056a4c2859397b1524520"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2002_ext.csv": {
+      "bytes": 14058,
+      "sha256": "d42f95f7d442783a558880371b9244449ce4320908d002aa590889aecd93b8e7"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2003_ext.csv": {
+      "bytes": 14154,
+      "sha256": "a1683737fae98d3fc3ff0c038fbf7a2e3b69b43e6f92cc3a177874be308df895"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2004_ext.csv": {
+      "bytes": 14183,
+      "sha256": "3dd6588bd8e9ef7f20cef088701d0243007fa57f6251ed6ad5dde6fa4732e86f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2005_ext.csv": {
+      "bytes": 14162,
+      "sha256": "c059be5f379839e8e6e9f1edf7650f23213654ab41aaa35a365728871636e449"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2006_ext.csv": {
+      "bytes": 14203,
+      "sha256": "32dba74b558c7a683c056009589d1d8e9dd3d42bc299f6f3b2436a6a082b34ee"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2007_ext.csv": {
+      "bytes": 13893,
+      "sha256": "d1908bd7a150fcdf23c151e162ff9e5ee533ab20854fd7310ae374dea6bc2efb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2008_ext.csv": {
+      "bytes": 14143,
+      "sha256": "0bb592e98faddd9993167d39180b154035d85378cba61e4fa6c51ef2dffa04d5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2009_ext.csv": {
+      "bytes": 14184,
+      "sha256": "7ef1e584f54272b1e6e218749bc1bcfde30bb2aee8879ad362420af1690c2f5a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2010_ext.csv": {
+      "bytes": 14104,
+      "sha256": "e496d4f7fe0bb13d55c58bd8ac640d8780b12f369776ca5f4b881d5f24ba2dba"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2011_ext.csv": {
+      "bytes": 14159,
+      "sha256": "4eb7a1271c0d622c7bda731391e054867fdc1c1d8de606f15fa903516ceb97c6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2012_ext.csv": {
+      "bytes": 13959,
+      "sha256": "18080eb0134742e636ef1ebe1908ae38654b1577db16da795c370b7e462013f8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2013_ext.csv": {
+      "bytes": 14279,
+      "sha256": "54cd58f337172cbf7063436deb3754578ce1a0f7f2342a12365bafef8130d95b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2014_ext.csv": {
+      "bytes": 14082,
+      "sha256": "6103a46f18ed9a0e4e543be5fbcacdf2a91b5747e3a0c6872ee72b31f47623da"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2015_ext.csv": {
+      "bytes": 14073,
+      "sha256": "3e6ca13c5b2e3330ed0ac67204dd35ceceb43a6a53a45ae87b2d2669cd1582fd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2016_ext.csv": {
+      "bytes": 14181,
+      "sha256": "c259faaf55f2ce112882e14c151e4b5c3af9a84d586fb7e96a79094d5386e967"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2017_ext.csv": {
+      "bytes": 14073,
+      "sha256": "e22d480a0b601a43f9c33f2f448e9417e39820f3e435f0fcde3e38125104702c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2018_ext.csv": {
+      "bytes": 13962,
+      "sha256": "28a6beecd23f41d17a934bbea37d051aa616406699be8520885220c8f9588d80"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2019_ext.csv": {
+      "bytes": 13964,
+      "sha256": "5125955969125c6eb1af2ad093510d7ae007185d19bdaee17dcaa5e0ea419491"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2020_ext.csv": {
+      "bytes": 14182,
+      "sha256": "4543e41c55cd3f14535a88deb6e8f4429a91146e4fd17115d1a15f4670c56bcb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2021_ext.csv": {
+      "bytes": 13966,
+      "sha256": "791f7ebbfac4b3ac66012062b1db66db90f1ac425d699f1cb43af9336f380e8f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2022_ext.csv": {
+      "bytes": 14075,
+      "sha256": "ac79040c340d0f1e2b0ef5a1a4ff871abe514f18cb662033c51e03e7901ae2d7"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2023_ext.csv": {
+      "bytes": 14164,
+      "sha256": "981fafd33825678cd0f95074b349a3151e1b7165ff06622588b0f5298711e7b8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2001_2024_ext.csv": {
+      "bytes": 14073,
+      "sha256": "6a9aa821033bbb25e7eb8288db9e80fa2a377b298674ccaed808d3f802e42f33"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2012_ext.csv": {
+      "bytes": 12570,
+      "sha256": "f98e983a633ac86702de52e78b10b4a15c78ffa92422cae650a1f3047bf37896"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2013_ext.csv": {
+      "bytes": 12875,
+      "sha256": "9506470534a4d5b89684615151237698d2ae910bf98f65671881b9e82db98b0a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2014_ext.csv": {
+      "bytes": 12676,
+      "sha256": "12eae1b55f9c3300153a7ca747e9490c6af67151342949fcf8cd53ff8d32cc91"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2015_ext.csv": {
+      "bytes": 12557,
+      "sha256": "cc11a665c03c7a255bf9c4e6736bf8f1518ca549528cbffba000f2a0387b3057"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2016_ext.csv": {
+      "bytes": 12774,
+      "sha256": "4b0b08fb6b7cadb7bd8885cf01d4e1fedd8a2b1f5e350210e2e3c03573a7d82e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2017_ext.csv": {
+      "bytes": 12663,
+      "sha256": "52fada85a87d9fd5d77526dfc9d662d6cbd95391070b1aa9ab3e1ac4f64e423b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2018_ext.csv": {
+      "bytes": 12567,
+      "sha256": "ee4b989de232d79addf8e790a70872feb37e297b21f4206223ac3ef5cdda8076"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2019_ext.csv": {
+      "bytes": 12569,
+      "sha256": "04f33f45250e0fab126d5cc3fd90222d6155f01412c269d5995b870152e44a89"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2020_ext.csv": {
+      "bytes": 12786,
+      "sha256": "f7da3fb5547de193046571e4d647d8cabea8e7618c7a26b234eda4e6d4aa3374"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2021_ext.csv": {
+      "bytes": 12570,
+      "sha256": "12f3776384b5b7afa5720a6b50dc66a99ba7662675c86d9ce9b855ec4ef80e3f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2022_ext.csv": {
+      "bytes": 12667,
+      "sha256": "75dc653ae3a679a9ca8e32d6ca0d13e539c7bcbb402704a71dca5d0068a5f87d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2023_ext.csv": {
+      "bytes": 12754,
+      "sha256": "d207af8e3b348a802e65968588b106716eb797b320d5adcdd6ea69adddd14c99"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_FZ_BA2012_2024_ext.csv": {
+      "bytes": 12650,
+      "sha256": "225c5627c45a68ca3f7b49828d6b9b215126c9fc275b7e2a2d7fbd8e2f732608"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2001_ext.csv": {
+      "bytes": 14317,
+      "sha256": "ace8a872f32d97bf9846be453df6f48450be4c8dac409e419c8b86e67ccde533"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2002_ext.csv": {
+      "bytes": 14423,
+      "sha256": "1d945a802e8cdbcfb857a6f8933134e11e0f076637d177e2980cdbf75489cf76"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2003_ext.csv": {
+      "bytes": 14340,
+      "sha256": "9926f3cdbee422e547bd2aeb9df22794e86de47fe470666f04a5a7141e5bbf63"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2004_ext.csv": {
+      "bytes": 14366,
+      "sha256": "b0f7214f51e68d7d006564629c046947b090c151295b99638c2a5d6bc53b1ca6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2005_ext.csv": {
+      "bytes": 14377,
+      "sha256": "6f0edd809386c8e25b76e273b319bd716c5b17a25667a2bf5316ed50aeaba827"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2006_ext.csv": {
+      "bytes": 14277,
+      "sha256": "e5fbc895f32a16362d07072af1c5cba2f1c39856838c54775d2a65d90f0bb9b2"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2007_ext.csv": {
+      "bytes": 14324,
+      "sha256": "853ba3b054b20dcf818ffbc3a3ab5e966df251045a098bee5f81b3fe082f00bd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2008_ext.csv": {
+      "bytes": 14418,
+      "sha256": "52241a900ace83e47103efcd6b407ee48d099fa3b0754f52af47a316007771a5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2009_ext.csv": {
+      "bytes": 14377,
+      "sha256": "2df2b559abeb816785f15a501e892bbb00da2a848cb59f449d9624c7a47ba7ef"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2010_ext.csv": {
+      "bytes": 14280,
+      "sha256": "67010049f7d87c762e1b67071a7eb6d2624a52ad59bfc5a8c1a26b3be6d66d3e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2011_ext.csv": {
+      "bytes": 14469,
+      "sha256": "6f6f50399ee2eb68369ca3477e3ffdf7798d5d3094a33f1f5169184f270420c6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2012_ext.csv": {
+      "bytes": 14166,
+      "sha256": "96c7c45c8f3afc121432cea513f799538e005feb8717752f65fbf258359577cd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2013_ext.csv": {
+      "bytes": 14412,
+      "sha256": "08bec98e0cc10063227ce73767b4b551e2e71277749a8bf1edf811bff0684295"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2014_ext.csv": {
+      "bytes": 14310,
+      "sha256": "303993a768abdfb5bd08e58cf7237056a2dbd0686211bd33668642b75edc90b7"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2015_ext.csv": {
+      "bytes": 14415,
+      "sha256": "5ba5aa388df64e1503fd0ec0fced1d91b66e8a7c95bd1340fb7b9268b01768d1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2016_ext.csv": {
+      "bytes": 14261,
+      "sha256": "c2d5b93a222561e9a80e19a03702a7060123ab3eac438d906e36a46219cb752c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2017_ext.csv": {
+      "bytes": 14386,
+      "sha256": "460f6c0a5da5c421113973f499ef71a7b0a3ceefe25bfbb1c775ffe238cb3b62"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2018_ext.csv": {
+      "bytes": 14307,
+      "sha256": "52d4980da96bf48d610876641fcc1779dd33d2b0cf03cb75669b4553041235ec"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2019_ext.csv": {
+      "bytes": 14256,
+      "sha256": "6f2c54923eb703fbc80eb663c93c23ce0c8fa180b54f058a9d8e6a695c0f56b5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2020_ext.csv": {
+      "bytes": 14355,
+      "sha256": "61dd5699f0e9a81a2b7d6be25cabe9a55d37544d6ec5407c2b1b78827cc76ef4"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2021_ext.csv": {
+      "bytes": 14361,
+      "sha256": "e2b54ef6c32f5437b0dce52e7daf23d0e872d69add29cd2ad8e676e3c7ffe8e9"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2022_ext.csv": {
+      "bytes": 14498,
+      "sha256": "4f04d65a128e30fe24db9392e74d49cd3d27e61ce5ef29c8634f694cffd052a7"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2023_ext.csv": {
+      "bytes": 14583,
+      "sha256": "b196ce762fb0978a7ca6b9af3f7fbebfd29038571113ba55620984874577c1fa"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2001_2024_ext.csv": {
+      "bytes": 14286,
+      "sha256": "1fa40ce24b5e521773fc31f4adcbaf800ae6b9354186af11d7b7bfe27a6075ab"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2012_ext.csv": {
+      "bytes": 12760,
+      "sha256": "dff30312d08afc4dd90b2b9032ab5f25571bc07efd030f74f71248cb57ac3226"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2013_ext.csv": {
+      "bytes": 13005,
+      "sha256": "0ee6b18dd8d6f75ef085ac329ca23c7228718bdcbece885458205b4230da1964"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2014_ext.csv": {
+      "bytes": 12905,
+      "sha256": "79bbe6510da7835c408d363a17ade24d0765d6453a3d45a1461b5c2aac20fa67"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2015_ext.csv": {
+      "bytes": 13006,
+      "sha256": "db963e4ba85cedd4f1458a4d4c5bf340984f88942f0d1819d239daad203cc2d1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2016_ext.csv": {
+      "bytes": 12847,
+      "sha256": "89a7c0434812d3acef51cd90500597a1ba755b3f217a86588b186700cd52dd9f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2017_ext.csv": {
+      "bytes": 12973,
+      "sha256": "0e5ef8a21f8fe6a8aa92488f8278a6a2541c83e82d0cb0680690e6968788f812"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2018_ext.csv": {
+      "bytes": 12906,
+      "sha256": "60a504d0c9fea717a291872f7aaefa8496aacf498d9a5b6fa8dd876bac9e782e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2019_ext.csv": {
+      "bytes": 12858,
+      "sha256": "fc19622e5eeb236dd388d90f8727b629a6298d6e79311e56139f030a84b32cf3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2020_ext.csv": {
+      "bytes": 12954,
+      "sha256": "7e409cfb41d68586e42b2fe1c830d7477f1555242563dec0c6173143ef1d26a3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2021_ext.csv": {
+      "bytes": 12966,
+      "sha256": "73df62a1eef4e1f8ae60b78b9ff469599eb707b6f9c6972f0850eeb4640ec870"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2022_ext.csv": {
+      "bytes": 13085,
+      "sha256": "abcc60ce912af3410d7b7b62fe720a50fbf2ee06b02c356e4230b64cc7a0a39c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2023_ext.csv": {
+      "bytes": 13175,
+      "sha256": "8e93d3e05e6e20fd595b87e6e8c116069042e53919f2f75fc621acbdde844a8d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_GS_BA2012_2024_ext.csv": {
+      "bytes": 12880,
+      "sha256": "278e3ac8f26bcf2193d33bb5aef18f0eca5c13473d1283271a427e6394217fbf"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2001_ext.csv": {
+      "bytes": 13820,
+      "sha256": "8bc229aa9a974ba74f39f1fb720a95c66be6377a10d924123f0b5849516d1165"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2002_ext.csv": {
+      "bytes": 13870,
+      "sha256": "f50d40c0937c5d0cc6778716a8d8627132f0077517481d01941d715b98afea26"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2003_ext.csv": {
+      "bytes": 13633,
+      "sha256": "5e2d7d63e5b6634254edd043060ef31fc9f48159f35c085db2fabc2a351b3e03"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2004_ext.csv": {
+      "bytes": 13703,
+      "sha256": "760998b5363e0e012a3a73df5fa0806df51ab15881aed1edf16430993160a7d8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2005_ext.csv": {
+      "bytes": 13633,
+      "sha256": "e38a48bf640b91d173c6ad1930bb8c399c14048678a876e52ac4cfeda921dcde"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2006_ext.csv": {
+      "bytes": 13735,
+      "sha256": "beda483aed6d2728055671475df40d03e4d632b9e2fd273003c37f6eff98498b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2007_ext.csv": {
+      "bytes": 13708,
+      "sha256": "3d0a5451268938f52866998cd361c2c5630121e7bd122812e9a5b8449363cd39"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2008_ext.csv": {
+      "bytes": 13655,
+      "sha256": "b139796ca85bb6752dc6bb508a8e18858d1878df0822d7cb7264ee59f3ac0efd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2009_ext.csv": {
+      "bytes": 13725,
+      "sha256": "a05d5c0348c7a5eeff575932de0bc8f9dbb908b115c7f4d4ee031b1a01cc42ea"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2010_ext.csv": {
+      "bytes": 13707,
+      "sha256": "c03ba5abc970e1778baf66d322139e9524099ae3592a84ebe1b20f03027d5612"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2011_ext.csv": {
+      "bytes": 14066,
+      "sha256": "7aae459b65a85e80293459d287ac29a5cc41ae8d747f30b0a079c7d181a13e45"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2012_ext.csv": {
+      "bytes": 14115,
+      "sha256": "16fb0a3c99b2cbd0e740101ce9e4db23c2952b300b30b3d97a3e79110e91a92a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2013_ext.csv": {
+      "bytes": 13767,
+      "sha256": "a561f3709bce518ca5beac6862a51e8fb1ae9a07e6e2d8344d9b500365287fe5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2014_ext.csv": {
+      "bytes": 13703,
+      "sha256": "c719a21bb078655fa1f4fa404b74a40a81aca54bf6ba2b9793a4948fc3cd861c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2015_ext.csv": {
+      "bytes": 13644,
+      "sha256": "9a46a281262e43467828e703d0532da774b176454289cb313428b4945c3efff5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2016_ext.csv": {
+      "bytes": 13686,
+      "sha256": "3275876c8cf41cd3be6dda1ae8390235c079b4facf311b2d21b1bab2a419d51c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2017_ext.csv": {
+      "bytes": 13734,
+      "sha256": "cb2560038ab09de1fca38ebf48284496a80c603d023db0f9bb0225659e528337"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2018_ext.csv": {
+      "bytes": 13696,
+      "sha256": "b58bbfb46363766b179a355bccb815b5b303302a62d7f439231058c12e29bb7f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2019_ext.csv": {
+      "bytes": 13726,
+      "sha256": "700d1edc45965877e908378f3e973ee57c707498d54ea522e39ea51ac0802ced"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2020_ext.csv": {
+      "bytes": 13882,
+      "sha256": "80f360d7e448f01c9e95b767b7c91197aff2885d8b385945b9b29f7682207308"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2021_ext.csv": {
+      "bytes": 13812,
+      "sha256": "0897b8b4182573658a790442a811d9f21e5ed51a4e8faa4b5445ec1faa1a9399"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2022_ext.csv": {
+      "bytes": 13623,
+      "sha256": "a6c6fb34cedde0f63e1de5f2b6729b779ad4e13228b41d222bee8430910a9b09"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2023_ext.csv": {
+      "bytes": 13759,
+      "sha256": "0f698f570cf662111ecf033e9a12938d5b6a237d3e10a166da9218a7724a2183"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2001_2024_ext.csv": {
+      "bytes": 13688,
+      "sha256": "82b2a3e3fbb137b74c26c55b32fc3bbb9a163d9c50599e6567af64af67e355ab"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2012_ext.csv": {
+      "bytes": 12663,
+      "sha256": "5f72b09b0c7d6adf3d368b4af521a5962a996b9190090d04a51cdfeac5980cd6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2013_ext.csv": {
+      "bytes": 12303,
+      "sha256": "db5bb70378ccbefda5d4b309bd4df72c729be9cbe54cd98d8170c1c6ac72a4b8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2014_ext.csv": {
+      "bytes": 12239,
+      "sha256": "ecfcb956f6cb972748c7a51a0bc4dd83adf4a8fd18f3f026dbebeac2a1e126f1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2015_ext.csv": {
+      "bytes": 12192,
+      "sha256": "09ce3e1d04427bc31531374aee7a4892a238399561e952b810716ac2d48c2a6f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2016_ext.csv": {
+      "bytes": 12234,
+      "sha256": "852de2db9d934c88160c37a92b82a181a43d3cced387ee430f54c0bcb3f4f6e9"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2017_ext.csv": {
+      "bytes": 12282,
+      "sha256": "298e1d0e5d401e0102dc36eb86a623b0a69b6d36d2470efb429342d5385c377b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2018_ext.csv": {
+      "bytes": 12244,
+      "sha256": "a662bc4f06968e3663915060dadd4aa9c02a41f7bb7cd8823c7ae81bd0a948a0"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2019_ext.csv": {
+      "bytes": 12274,
+      "sha256": "1ad61fd31120d76f147c636a7cc9642f4069883504dc06f5c104b3af2803476d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2020_ext.csv": {
+      "bytes": 12430,
+      "sha256": "d44febf5bda58769eb4a4c6abad1c7d0a1ddd2afdd1cc143dd2748f0875eacd1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2021_ext.csv": {
+      "bytes": 12372,
+      "sha256": "a9f1287400218272344672e2fddd5042294de7ca804549fa5894d026ebff2bcb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2022_ext.csv": {
+      "bytes": 12183,
+      "sha256": "5e9337bc53d3660b783a12e6a714ba89dc7e5f614e3ca1440271dd3e1708ec94"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2023_ext.csv": {
+      "bytes": 12295,
+      "sha256": "76c22e9f6413ffb5bbc4cd11aad23c99d7360abc000c4e3b164c418d963d355f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_SS_BA2012_2024_ext.csv": {
+      "bytes": 12236,
+      "sha256": "f4d823bf5dc5d047fe0941a8ece5dbc73ddab2ce5ea9cdf70d0feed5ecf18784"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2001_ext.csv": {
+      "bytes": 14287,
+      "sha256": "5e5d45a70b2cd1fed30b1cfe693767d856d5ea78beb2988f52ea474647ae6266"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2002_ext.csv": {
+      "bytes": 14147,
+      "sha256": "a51c2d75b950e9e291b2e11349d9c56f9460b768b47e55cdeb81cbd1e8360963"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2003_ext.csv": {
+      "bytes": 13997,
+      "sha256": "1224a47d1408dc041e16c5816859ea14ee7323a36ab8c1811d9113e5824b41bc"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2004_ext.csv": {
+      "bytes": 14226,
+      "sha256": "61c559ba6ca889a3e93ab1f9725cc42e57d967289bfba200f03392cf77f4f6ca"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2005_ext.csv": {
+      "bytes": 14043,
+      "sha256": "da6fbb5c541a87391f7adb4460ff6740dd3ab934ba8cebf4dc0d53fae83d0aaa"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2006_ext.csv": {
+      "bytes": 14150,
+      "sha256": "d0adcf7fc487567d1b5b6a66df8dc880947130564b4da67fb449cf28380819fa"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2007_ext.csv": {
+      "bytes": 13961,
+      "sha256": "ec5278f739589bae0b74aa7bb6dd4b1fe5787836048f3ba9e9286e18311f8e85"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2008_ext.csv": {
+      "bytes": 14181,
+      "sha256": "f4d3ad980e1da783abe93caf2bb99230a8a0c9e1e3ed08d179118f19d9ae109e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2009_ext.csv": {
+      "bytes": 14238,
+      "sha256": "028fe63ea6427d8b408d9d790c63125c07eace620d9d8251b499f000e7f35a16"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2010_ext.csv": {
+      "bytes": 14084,
+      "sha256": "31686b44ae8df2be206dc3bb3ba3920f0b278da4e81512691c5b4df51c72b80d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2011_ext.csv": {
+      "bytes": 14306,
+      "sha256": "ea412b588938313dd5c90cc955548cba11eb179bb6d83cb6d617a55862ff87a2"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2012_ext.csv": {
+      "bytes": 14213,
+      "sha256": "9c4ed99403b1fdf24a64a1e70cb2ade5a3930738ebeb5e8b579eb664f5fde139"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2013_ext.csv": {
+      "bytes": 14292,
+      "sha256": "e083792f59a621668a949a43d3dbc42b1eb33e7f8163edcb21361cee31d857cc"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2014_ext.csv": {
+      "bytes": 14133,
+      "sha256": "3fe2f89c66910f134ae4ada1bdfd27bf9561f2d6b9e9572c702642c1769b2ccb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2015_ext.csv": {
+      "bytes": 14165,
+      "sha256": "78c7a6e9812c071638dcb9c6a31c6e6285e5ca80f099da453e32a09fd3b3f9a6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2016_ext.csv": {
+      "bytes": 14238,
+      "sha256": "b854649da603a02794033ecbf6865d3103f407c8369d74bc2f14ae04b581b751"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2017_ext.csv": {
+      "bytes": 14360,
+      "sha256": "5a6caf19800ac6f122ffcc5c50f94f34611be46956acd35b4742c7628af66c31"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2018_ext.csv": {
+      "bytes": 14181,
+      "sha256": "238bdff5fbf0b8fa9ab2fc196202cf63e0d2f4ea0a799771696c3ef905fb9088"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2019_ext.csv": {
+      "bytes": 14112,
+      "sha256": "970cc3faa3293e57d83186034c71ca7012e9e00aab3ffae075489afdf81735e0"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2020_ext.csv": {
+      "bytes": 14237,
+      "sha256": "a3a3b03d2dc6b66535b3ae677b290007afd479e2d10bafb0cf927f6120567ff5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2021_ext.csv": {
+      "bytes": 14260,
+      "sha256": "755bff9f898ac67f4ded38240097763344a3274236ca1783e459b60f7d525ddc"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2022_ext.csv": {
+      "bytes": 14337,
+      "sha256": "341bfd793ec856eeb551cb644a1e325c7f603476a5ba9609fe54a7c0ff667a5b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2023_ext.csv": {
+      "bytes": 14227,
+      "sha256": "e96d50895975825c046bd7c4b0e46013f98802ed4ba09656aa947258f2a51659"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2001_2024_ext.csv": {
+      "bytes": 14142,
+      "sha256": "5dcbf13d65fda94136c29659201d31198946722d5514dc01a1cf1f318f0558b9"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2012_ext.csv": {
+      "bytes": 12741,
+      "sha256": "282e95098e2fae11f0324a312740fba9ff24228cca4c5eec3cc7002f2cd3f128"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2013_ext.csv": {
+      "bytes": 12852,
+      "sha256": "ccd77dd4e869450897cb1e29e7855d46bb7f1489d4d5a67868a52afcf5c14e3d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2014_ext.csv": {
+      "bytes": 12659,
+      "sha256": "99de521873dd61c2b75cc49900c453bd83cf50728661cf539445907b26a1cdcb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2015_ext.csv": {
+      "bytes": 12705,
+      "sha256": "110414c8e0eaa57f074a4b8dc89c392fe819cd4d2aa0f431dc155e6f81f048a5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2016_ext.csv": {
+      "bytes": 12755,
+      "sha256": "fd9072b578adc3686659e0b00457d1b5cc97600d38842b36aca369b34b0dcb9b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2017_ext.csv": {
+      "bytes": 12872,
+      "sha256": "0e65ef24c816e78c2d32c01e871e9e75465f9ae3c34d0f47f0982274d81723f6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2018_ext.csv": {
+      "bytes": 12699,
+      "sha256": "0392f675b2eb575975254d23d96b9f1c4a9391b6fd424e99b1df7bb77355ee8c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2019_ext.csv": {
+      "bytes": 12666,
+      "sha256": "774d352f94c58776c0ececd86cf0e3de84996b80c0ae8207973134a1b1c739b4"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2020_ext.csv": {
+      "bytes": 12764,
+      "sha256": "5a2ab10d58f89665f150623971d64cc0cef25f55656a8eca2806dc586b74a81d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2021_ext.csv": {
+      "bytes": 12797,
+      "sha256": "eb55d0f1b86954758e7edd04f96c54fdd94cfa5c194cec66f33e498313e05b1c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2022_ext.csv": {
+      "bytes": 12902,
+      "sha256": "5e65e3da3c45ebf7b3aa43befe3a7dbddf40b3bec2abdab1ef203ba92d0111ca"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2023_ext.csv": {
+      "bytes": 12754,
+      "sha256": "ddd740fd4ca0f5e9296fe6be1251e66dc0c8c731a2cd486a1a4b304ecd4173aa"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_acz_monthly_c3_TZ_BA2012_2024_ext.csv": {
+      "bytes": 12673,
+      "sha256": "b37017cfb1cbf30575cb53902ea04508b24045f43ffb3dc14bd453bb426c581e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2001_ext.csv": {
+      "bytes": 722881,
+      "sha256": "2003b20975f327caee84b88c19bd50a18ffdf61b989266ea82223331da4b7067"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2002_ext.csv": {
+      "bytes": 725355,
+      "sha256": "57bfc22700ac750015e929764a078735af831dd885c0936529a969345597b96b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2003_ext.csv": {
+      "bytes": 722081,
+      "sha256": "e760dc32845ff2e09326a7630def7659c94855c8fc9803a4fab45e1a53071282"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2004_ext.csv": {
+      "bytes": 726177,
+      "sha256": "a80c67e6df9da503e82bc6bbb4903f482a71091cd08e6eb3de1cb6763b3b21e1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2005_ext.csv": {
+      "bytes": 724660,
+      "sha256": "ff9a09b2361878fe0f39b52a10f4a739007a0d47ed6674ac4e876ee7d665a166"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2006_ext.csv": {
+      "bytes": 723467,
+      "sha256": "4bfd95108a74d4c0e7ba1aa8220235aad1878591d815d7631a487dba449d49fc"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2007_ext.csv": {
+      "bytes": 723903,
+      "sha256": "b342e5a939d396fd6af2fc73e35b09e7a84dd86ef106d2896e1a1ed52ff13bdd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2008_ext.csv": {
+      "bytes": 724355,
+      "sha256": "b70cb32d1ac667a22d0ac30a0b2323f74af81fd57b4fba07f98abee1dcde2273"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2009_ext.csv": {
+      "bytes": 721676,
+      "sha256": "9e619eb3f7285a9289316acac0d7e50b74dc3fabb19d751bc6edf1a82838ee92"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2010_ext.csv": {
+      "bytes": 724059,
+      "sha256": "1d7ccfeb84b25e2dc1007dae000cda5ff1de0727484db9cd093d959de41e3a3b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2011_ext.csv": {
+      "bytes": 723565,
+      "sha256": "776de3a295a1481a1fe3bc934de4ba8beb69e812bad43bc9950be1f903fe543e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2012_ext.csv": {
+      "bytes": 724604,
+      "sha256": "0b6e07d61b3768b03654afe4d1b386c10e23926905d8fc224d37e3b6c1acc14f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2013_ext.csv": {
+      "bytes": 721952,
+      "sha256": "131a9aee44746f67ee711e9595b9a5320cd11f3c1f050b3a2b40ffb01568541d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2014_ext.csv": {
+      "bytes": 721871,
+      "sha256": "8638010f5d2944756c83f97f3dfe08efe6c71897bc05e07250bf0f71c497022e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2015_ext.csv": {
+      "bytes": 720599,
+      "sha256": "7f5b2e4a5084b578db7a64527f4bbd7d1a37b9129eec8b79de22946c5e2e0a2a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2016_ext.csv": {
+      "bytes": 721224,
+      "sha256": "7dd98c5e5090343926fd857dea8f172257f1c5588ccd691a78cdf26185200636"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2017_ext.csv": {
+      "bytes": 720135,
+      "sha256": "0b25ff0890f8165ca64430cd3f935c37f240d8c8f6b648b5e2fd876650854be9"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2018_ext.csv": {
+      "bytes": 721935,
+      "sha256": "f1fb8bc614cacdc098e03d7ffca0b48f13780e0cc71b661cc6162c682c5b7ecd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2019_ext.csv": {
+      "bytes": 719735,
+      "sha256": "a87ba712ede03b52fdc5bbc4bdf50afb76b627a303a6cecaf8a6074c3788916e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2020_ext.csv": {
+      "bytes": 720884,
+      "sha256": "c97550858bace38b9f02c8cb79d7d6889beedab3b23cd244cb95b5e1dc7d1a9f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2021_ext.csv": {
+      "bytes": 719736,
+      "sha256": "59f7685c262517359f232aaba7851813690a267c813a6b4fe4090035844c1a57"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2022_ext.csv": {
+      "bytes": 721213,
+      "sha256": "24326b0089bccd61788d176d7955d933462e9ef551443501b7d911976fd42e68"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2023_ext.csv": {
+      "bytes": 720207,
+      "sha256": "2aba48a2852dbdfae2ed9efb6513f71507a0b5f7c70db8c616833816d26e0f2a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2001_2024_ext.csv": {
+      "bytes": 720113,
+      "sha256": "2ea6418996f56e832a0f1676212d2c5b3c54ffea031d682199d5b86f2f650171"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2012_ext.csv": {
+      "bytes": 639798,
+      "sha256": "bcc736bd4fd2f7f2a97878ef14eed3ac0b257c9bbb68cb50acffa41c7dc7642f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2013_ext.csv": {
+      "bytes": 636906,
+      "sha256": "6d5f688b876efcdabf4f8fce43462e25186f4ef704835f14a9bb24e3db58fe61"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2014_ext.csv": {
+      "bytes": 636813,
+      "sha256": "db42f533b0f563431160a81a87bd3cec0e141ed9253ca5d9094884887d45deca"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2015_ext.csv": {
+      "bytes": 635424,
+      "sha256": "47fa20213e313a453d5d95ca9a1e334d84d24ae81ba963634de01ef5c08c210a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2016_ext.csv": {
+      "bytes": 636270,
+      "sha256": "9e27cd1d7970df7970615bab3ad2cf7e4ba67c807338420ab37b1cc6323a9798"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2017_ext.csv": {
+      "bytes": 635071,
+      "sha256": "62b2e42eb966e08bafdb1d2acc7087aed567d326866d8e5c3b11b4bcfe92c890"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2018_ext.csv": {
+      "bytes": 636713,
+      "sha256": "c0cf0575ae4a4252be208cba3b99177f47f4a19d9d90edeaac06bb0e6073aa60"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2019_ext.csv": {
+      "bytes": 634672,
+      "sha256": "9d11c59862c8d9c56b4d2a41471d24bcce62075904997723fa9f287dcf6782fc"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2020_ext.csv": {
+      "bytes": 635825,
+      "sha256": "241ae06372d06b291bbc06ec73720cc759e057784c9f829affd4549d23648fd1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2021_ext.csv": {
+      "bytes": 634721,
+      "sha256": "ab45332aaf2955f30a43ab754a088795687906ee45841c23253907210c4e6a9e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2022_ext.csv": {
+      "bytes": 636263,
+      "sha256": "fc53236c4e023d1d1f2dbd82e41a13996cf8e6f73228142af150200b6655ca0d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2023_ext.csv": {
+      "bytes": 635003,
+      "sha256": "2f1ba9e79ec22b46527bad13824458a51f0221dfc991666f5b881dc1760156f1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_CZ_BA2012_2024_ext.csv": {
+      "bytes": 634907,
+      "sha256": "e024dea5ab11513aeb364a32c19f6c9a875824920929c6d7ca5d191d577a7fa9"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2001_ext.csv": {
+      "bytes": 1389768,
+      "sha256": "c4afb48b2d53b5d34ab2d1606f7012cfaf521ba9a81e74d7f8960c47d7a868e9"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2002_ext.csv": {
+      "bytes": 1389877,
+      "sha256": "22924421aa6b419fa57d5ebfa945802abfd71de3d776590e8f4e22b3e4e21580"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2003_ext.csv": {
+      "bytes": 1370599,
+      "sha256": "d1e9457251c81924c0a26f41dd0b05a55b491cf8155b5ddccf39ff38b089cf35"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2004_ext.csv": {
+      "bytes": 1380115,
+      "sha256": "027bd7a52bcc9496f63d02b2fce1ffe24d2261e8d5e4ec3a729f7e18d071d380"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2005_ext.csv": {
+      "bytes": 1378731,
+      "sha256": "af31f924bbf49bd1ef842f7cfa35fbf3b64a4e2ae3a39f45b237c2a084e3c629"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2006_ext.csv": {
+      "bytes": 1381216,
+      "sha256": "441e87bd222cd4879938072a828332a3b7296202f2275a5e4e33e0f5ecebdbea"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2007_ext.csv": {
+      "bytes": 1378814,
+      "sha256": "898f8725c90a6c361393161db6d23db5b53b0b0249f2edce18721d4fcd4331d8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2008_ext.csv": {
+      "bytes": 1376231,
+      "sha256": "e7297b480b3d34ee6fec98f8322c488c91cc6787dd8ae8300223d02e47c793a9"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2009_ext.csv": {
+      "bytes": 1372316,
+      "sha256": "bcb4987d639024e59987192843a387473201a5fe876935586da1ee51327d4c4d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2010_ext.csv": {
+      "bytes": 1386331,
+      "sha256": "727682e97ab4780936ab715afe697cb2efd680fb9a0f8d8a887a8f02db8e1bcb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2011_ext.csv": {
+      "bytes": 1388265,
+      "sha256": "a368d975ba8678d83e17a23d6d1064b66f306fdad2235ee46d0a28cd5b9a0cec"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2012_ext.csv": {
+      "bytes": 1398646,
+      "sha256": "30e477ff39862a2e5c084184682b64a1f641005182e034f6789258a5c522b96c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2013_ext.csv": {
+      "bytes": 1379329,
+      "sha256": "784f2c701f1c69695edb2aae47e878d6fa7941ec4bcf087e57f631a748b2a5d6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2014_ext.csv": {
+      "bytes": 1379129,
+      "sha256": "da2b8efe1eb30e31bb4b485def733ab2a64348f5eed81efd7cad57b72f7cd184"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2015_ext.csv": {
+      "bytes": 1384312,
+      "sha256": "4e0942609c6d583824ebabc20799a014f61d8b46ad3c4cb5d6b4e2cc832876c3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2016_ext.csv": {
+      "bytes": 1382151,
+      "sha256": "55d717f0c860f70daf861223bd566cc7987716a3d048773afafddaebab08e3f0"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2017_ext.csv": {
+      "bytes": 1380548,
+      "sha256": "c7e24b0ebc56b0915dc692e52ac115b072f95e4e6efea534ba1d8cf838779bcc"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2018_ext.csv": {
+      "bytes": 1383398,
+      "sha256": "36f6ca466aeebe62925ad71b839ad509bafb55839c9b007ee3123170911c39dd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2019_ext.csv": {
+      "bytes": 1379147,
+      "sha256": "b3b31e43e7850c23a50babde2b08a123320a18eb84f964669821b8f61fcce3ae"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2020_ext.csv": {
+      "bytes": 1383490,
+      "sha256": "a2b1245a44eaf8a223b451bf351055238a587b5c987866c1f439a403aa8d897d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2021_ext.csv": {
+      "bytes": 1378403,
+      "sha256": "3539868016b426b9f2e222bc8efbaa70fc092b135088752be685083326d2aa14"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2022_ext.csv": {
+      "bytes": 1386081,
+      "sha256": "537a750870431b65b9ad55c7868c38c3f24d05d920489a2abed235ad4f24b442"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2023_ext.csv": {
+      "bytes": 1381108,
+      "sha256": "5ae8289b4ade7c45ac13cf6aa25d1315ae9d5fa02be1648f2e19511219444a44"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2001_2024_ext.csv": {
+      "bytes": 1380283,
+      "sha256": "a373d618be8556216bc1b203e3b65d02d979a64e7da393dcd51bae62f6bd5639"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2012_ext.csv": {
+      "bytes": 1238197,
+      "sha256": "6b2a587d756671bb0f0964529847d7eaa102bbf662aa67e4f5b378914946ba2c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2013_ext.csv": {
+      "bytes": 1218699,
+      "sha256": "adfe12ef2d0a739b861dad5f418ac49c59fc1524118a61d775c7d01d21ba4cae"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2014_ext.csv": {
+      "bytes": 1218343,
+      "sha256": "273d429ec7b561a8f65aa5115403dbd7f821d84ffbcce8a16332b3b94a4804ca"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2015_ext.csv": {
+      "bytes": 1223492,
+      "sha256": "d02319f1165cb7e4c0207a647d97e96d0e7b3a889a13c322299f513959e1c7cb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2016_ext.csv": {
+      "bytes": 1221474,
+      "sha256": "be464357459c1cec9316fae357192e48dc36305ee55d0205b7292dcfe3a070cd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2017_ext.csv": {
+      "bytes": 1220052,
+      "sha256": "82f46b5c3bac96cc19700a928810b4bc5cf04c324ab69971058ae1ae2ad6d418"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2018_ext.csv": {
+      "bytes": 1222705,
+      "sha256": "9df14dbd16b7b1af813227e2f88d78d2d8610ce8febe6fc488978a88cd082567"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2019_ext.csv": {
+      "bytes": 1218548,
+      "sha256": "0bd63b08040a465af02ee55117257b5550de2cae4442dd09c6001a1dbadba690"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2020_ext.csv": {
+      "bytes": 1222845,
+      "sha256": "c507d93d6c2adb9804cf702b69e24bdb1d726e6dd7304d2ef638061f716b9ae8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2021_ext.csv": {
+      "bytes": 1217807,
+      "sha256": "3f12234300086e1dd6455ae31c0e861bd70130e5cbde70bc6391fc857e685fb1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2022_ext.csv": {
+      "bytes": 1225409,
+      "sha256": "8e9ccf5929db995ecd992825762abe71ba8ff909563b3ba069a20a16a665fb22"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2023_ext.csv": {
+      "bytes": 1220538,
+      "sha256": "aa4584d5bbcaa3950e8af93189c49051a1861bbecf78f77e7d21749c14bc61d7"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_FZ_BA2012_2024_ext.csv": {
+      "bytes": 1219708,
+      "sha256": "5f9e695bf68e2e7d53ecd3635593164750f0025ef03971eb0c7bbeac25b3b4ef"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2001_ext.csv": {
+      "bytes": 579911,
+      "sha256": "0ed3bd7e5fa19c6618054755b870478668f8321545c937c8749a838524a54e29"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2002_ext.csv": {
+      "bytes": 579936,
+      "sha256": "74c091a53d3feffab7470a5b3ca8a39f6c33d12845e14f7d3cb4480370d26f53"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2003_ext.csv": {
+      "bytes": 578514,
+      "sha256": "7e7f318736e0e1fb0b2926d2596090f2e4fdbd6afb448081b6b87e9d2cbbdd70"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2004_ext.csv": {
+      "bytes": 580096,
+      "sha256": "e10230e9c3f9274f628fed42c0bc618f5b73068e9d9afefdc39e20fc040e53da"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2005_ext.csv": {
+      "bytes": 578794,
+      "sha256": "ec682811f5255984c08ba8cd541aa668a48ccd3bf08e36ac2977b95b401224aa"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2006_ext.csv": {
+      "bytes": 579061,
+      "sha256": "583a4c9a72f2138157ea51d996866afe55e7230292e5a259bb4ffa3232b93a93"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2007_ext.csv": {
+      "bytes": 578160,
+      "sha256": "2ffc5c454a86731d2b8e8136fedd336da7c1236d9657823a6f29677243869543"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2008_ext.csv": {
+      "bytes": 578820,
+      "sha256": "b33d92c6a3db0648ec7652bc25008e819eb823a5ddb47c795f939292e50a43bb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2009_ext.csv": {
+      "bytes": 577480,
+      "sha256": "73793ebdf04d08a7407cd87b1954f0d921688c6e4627fd0d4b5eed472a54539d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2010_ext.csv": {
+      "bytes": 581029,
+      "sha256": "615f7b1754f2c59efb6b18914638654f20ee1ad3899b4c77d695377d3e2c93b6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2011_ext.csv": {
+      "bytes": 583625,
+      "sha256": "48440fa894ab2614f4c275b73621372547df4b99f2ac6f62c3573d861c107177"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2012_ext.csv": {
+      "bytes": 581116,
+      "sha256": "f9587a4663bd8bd1f89c8baea135301ae683b9f9f4f918fc95d73e8c4ecaa12f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2013_ext.csv": {
+      "bytes": 580488,
+      "sha256": "83b0306650b8e4b8e6799746a4c36576129e111b226005a99f156bc7872598f3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2014_ext.csv": {
+      "bytes": 579643,
+      "sha256": "4628a3b521a949c31a6e86b9468bfe493738191a8717b3da5a38e40ee56a0c57"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2015_ext.csv": {
+      "bytes": 580344,
+      "sha256": "dc19ddf222607ca914bc7c06ecd95a2309d212cc304468006978d9bb06aeac22"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2016_ext.csv": {
+      "bytes": 579979,
+      "sha256": "07f1cba612ec2563abc2bc50f9f773dfba6cc17b15d8c3b17696e7cf46cacd63"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2017_ext.csv": {
+      "bytes": 581947,
+      "sha256": "405ce7bbcf5d046544ffcc6897875a0ad46b2c85831953b90708bbf0360275d2"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2018_ext.csv": {
+      "bytes": 579966,
+      "sha256": "5e7a5bbc3acb7cb859dace1193384f3574e62ac2206f2f38550f09d271a83aaa"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2019_ext.csv": {
+      "bytes": 581953,
+      "sha256": "f78822e484379fb705948c54dce12d58a3a99cd240495008b17235bedbef5f05"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2020_ext.csv": {
+      "bytes": 582749,
+      "sha256": "fc429a85f5f4a9797c7acda23f24f3cacbe00b20464fb5cd2fa3a900c5da161f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2021_ext.csv": {
+      "bytes": 578572,
+      "sha256": "7de809e1d974aefcf2be13a8ddf75f6096a660f1197b21c910a86028d8d3f10e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2022_ext.csv": {
+      "bytes": 582181,
+      "sha256": "971f65b4b228745ff5449fe562472d23421c892eac394a652e8cb365a6666c04"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2023_ext.csv": {
+      "bytes": 580082,
+      "sha256": "bb58ceaf74b92ddb457224f0777b548ae47a1a1ebc1a83892afaa82cf78c08e1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2001_2024_ext.csv": {
+      "bytes": 580717,
+      "sha256": "28c079aa5f77d424e75b2fe5de65d8cad4d6d8f8f7a1802d1fd2029cedd912fd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2012_ext.csv": {
+      "bytes": 515844,
+      "sha256": "bc4f01c553c6df9b43674a07a99150ad6776a7841a095561b1804de8fd07062b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2013_ext.csv": {
+      "bytes": 515198,
+      "sha256": "dc35ff1cf965748956a3edb569323a382b78e5be698960e0a68e146e8f4d8657"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2014_ext.csv": {
+      "bytes": 514329,
+      "sha256": "2cee23ce37ae1e70bd290b62e4e04caf27a65019a573402f8868bbe5c5fe1a64"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2015_ext.csv": {
+      "bytes": 515038,
+      "sha256": "2d25cc3682a52a5724766303e9b15c502585488808f593fb7d3c9b15f21090e1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2016_ext.csv": {
+      "bytes": 514666,
+      "sha256": "066ec32c40362f6b9a01979e2b088caca1b290d25bf94e7adf13c873f8084996"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2017_ext.csv": {
+      "bytes": 516661,
+      "sha256": "5920ef9250b9cb329c55cecabc7a0377832f18c954598aa0f9a7046bd89f308d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2018_ext.csv": {
+      "bytes": 514647,
+      "sha256": "95ddfcd8188cbe12a8a34b3e3ed91ac04cfe1eb5af04a8ae9bb9f511db5f33c3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2019_ext.csv": {
+      "bytes": 516671,
+      "sha256": "8e965b9f317ea83cb8bff5b5d1e84a74c6a6d88aea1777305d5f6f0d179dd8ea"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2020_ext.csv": {
+      "bytes": 517466,
+      "sha256": "ea191311e317869d027219ea8a2fa2a473d8dac074fac4820fe66f5705b87090"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2021_ext.csv": {
+      "bytes": 513267,
+      "sha256": "3608f2acbd5057e0ecf653783826607de506f23e1546e5d4eaab944fd757c590"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2022_ext.csv": {
+      "bytes": 516884,
+      "sha256": "9e12a821f073d745e2534512129da63845eb994e0c536f5d015f635ba7b563e3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2023_ext.csv": {
+      "bytes": 514780,
+      "sha256": "46c8c77dacc13b8add31f16ceef22e9e73a4bf3e12f762cbbead3b6294154eb1"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_GS_BA2012_2024_ext.csv": {
+      "bytes": 515406,
+      "sha256": "70e7807f68655772542e70973a31e8e6fbeeaa8ae9eace8072611686b2e7942b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2001_ext.csv": {
+      "bytes": 250246,
+      "sha256": "3f9ede7932c8edf0a1c0b3a37ab8fff8a6a4027f95b124d109ffd667c73c7017"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2002_ext.csv": {
+      "bytes": 249750,
+      "sha256": "475eedea2d01ce075023c4c0bdeaaa2d8b4ebdbbfcda39c48249cb8f2e1b3893"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2003_ext.csv": {
+      "bytes": 249904,
+      "sha256": "5c1b6b48828bdf2409d96bfc2fb08a13f73bbf68635f865d7c7bb40d17ff362e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2004_ext.csv": {
+      "bytes": 249983,
+      "sha256": "03646f8e1c914470e9598e1082e359aac0b8bb091f81b10589d22f8c294fdfed"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2005_ext.csv": {
+      "bytes": 249643,
+      "sha256": "5f01034a8cf52de7752352b25335c141c7d0b003ad6e02bed8f3664eef57b5db"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2006_ext.csv": {
+      "bytes": 249255,
+      "sha256": "1e775020f187181e5267707e5ae917344af997c6404aad170676abe707d774f8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2007_ext.csv": {
+      "bytes": 249759,
+      "sha256": "f9398f55672043f6bc288dbd630c383c76950a7b64c8ac823933b16b574f5526"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2008_ext.csv": {
+      "bytes": 250065,
+      "sha256": "86f6a10b0ffd1e1658b17f741a7be10d23595119edf05008992244d83d8f390d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2009_ext.csv": {
+      "bytes": 250647,
+      "sha256": "41caed0c92824b5290605aaf95c3a8498c45be00dab795f5139e72c5b0f924fc"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2010_ext.csv": {
+      "bytes": 251267,
+      "sha256": "d8b79a985f90d92cd46032f84eb3f81e3723b8e2aa38845cb2204c39afd41af3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2011_ext.csv": {
+      "bytes": 250223,
+      "sha256": "841d569e156886562a181c8f673a67a5e9535705e6ebb9c2eb493c44cbeb2738"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2012_ext.csv": {
+      "bytes": 249937,
+      "sha256": "aed43fea9428b264da84a75dd2808eeae36955c5ca16abc9e1a476ff94abd722"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2013_ext.csv": {
+      "bytes": 249243,
+      "sha256": "68534d14bcb88abdbe5e926fd9629f7b15aada1841c9cbbb7eeb2890dda0e657"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2014_ext.csv": {
+      "bytes": 249899,
+      "sha256": "9cd476091d04e66049ab8183cb52318a22114bee7fa35609c3ff7be5d7d4058e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2015_ext.csv": {
+      "bytes": 249338,
+      "sha256": "82aa81071c5ce54809e529015580e2ab8aab4d3f53af896c212e89a8e9e856a4"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2016_ext.csv": {
+      "bytes": 249634,
+      "sha256": "7b870e2ebaae44cf2ee3ccec84f7151156332ec9f8e3c71e12bd14b608439753"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2017_ext.csv": {
+      "bytes": 249883,
+      "sha256": "2a11d95fccad2e3fd5d781db471d92a58f0a2365eaf348ebdf7cac240da886f6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2018_ext.csv": {
+      "bytes": 249729,
+      "sha256": "5e69e87e174aa370076c31c780697abcbf79b17728faac6cdd0c1b30c19e0148"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2019_ext.csv": {
+      "bytes": 249679,
+      "sha256": "9e729e57e563192fab91d366674fc2c8263f701928d0e347649cd5a0f29ec7b3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2020_ext.csv": {
+      "bytes": 250906,
+      "sha256": "4adc0b909d928f4bb5d0d4fc4aba31e8ed5323cb79fa415a2f73f8041c3b2e1b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2021_ext.csv": {
+      "bytes": 249215,
+      "sha256": "4af225567bbac64fbf601a59dd2e120a9a912d17e06b434f6d76ffd868bdff7b"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2022_ext.csv": {
+      "bytes": 250113,
+      "sha256": "955350221a5665bd343ad2c651242d850fb2e3ec68a169bb7ced0df2ecb5b317"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2023_ext.csv": {
+      "bytes": 248723,
+      "sha256": "fd4b2242373e55e66a2ee0554e090a57d7a353d10caeb7672fde5d640873d07e"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2001_2024_ext.csv": {
+      "bytes": 248853,
+      "sha256": "5014d8f300a94e261a5914f138e7f4ec62925e7dd6ce1b06a96b4f3b422beef7"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2012_ext.csv": {
+      "bytes": 220897,
+      "sha256": "4e0ef5033ee5073f74b41901777f07474e976480d9ec0916d08880f67846021f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2013_ext.csv": {
+      "bytes": 220203,
+      "sha256": "898b68ac62d6747e9f5491610ee14049c25c633cc895432a6968e0801e7f9e56"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2014_ext.csv": {
+      "bytes": 220859,
+      "sha256": "f8074d4993cf66e58a89bcc1b533cbd005571a8b3492ba5fd54eebcf6dcbd21c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2015_ext.csv": {
+      "bytes": 220298,
+      "sha256": "0e6a08edce77dc2ded312399ddc4eed6b569a90d9fc706df49c799d28b610aeb"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2016_ext.csv": {
+      "bytes": 220594,
+      "sha256": "ff3ee5efb47c38262ebd1bdcfe24f2e8162973b94aa816972cfbec31828baea5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2017_ext.csv": {
+      "bytes": 220843,
+      "sha256": "da6771d6b5fdfbec392918c622edcc51eaf578530995e86d8295a8882137f310"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2018_ext.csv": {
+      "bytes": 220689,
+      "sha256": "616fccb1aa334482a8dd3959b416e0f680398a4018e26aaf977b38a55a8b6a20"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2019_ext.csv": {
+      "bytes": 220639,
+      "sha256": "71b27f6d09e4996f99b69914fb956a0853080f176e5e190f9615a8296cd9cf16"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2020_ext.csv": {
+      "bytes": 221866,
+      "sha256": "779c3ee588624962cb3f28618240bb591befc9ac6ada7df4bd99ed6a93758b72"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2021_ext.csv": {
+      "bytes": 220175,
+      "sha256": "b56b71c3564d6acb2f110b41edae8a86dd0b7c898e62e0dd971a276cc2449d97"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2022_ext.csv": {
+      "bytes": 221073,
+      "sha256": "6b8869ce2f07f1ad41558d15ac559f5db69916708908688451c80ea22be7540a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2023_ext.csv": {
+      "bytes": 219683,
+      "sha256": "65c00bb696f66954593d5d877b4fe5b5cc292f25e28a95c657dfceba6ea73c8d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_SS_BA2012_2024_ext.csv": {
+      "bytes": 219813,
+      "sha256": "e0a221a403b4bb3fe3aceb79b4545913d7e86c564577fd473b20193a802a6735"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2001_ext.csv": {
+      "bytes": 347093,
+      "sha256": "0027fc371d47a6e2dd9e7afea609ef4e8a1a7c103cc1eb3dd205c4174955ce17"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2002_ext.csv": {
+      "bytes": 343499,
+      "sha256": "ebfe757db13f1396682332d82f115a79d410bb69f11f8558c2b9bb19b23ad811"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2003_ext.csv": {
+      "bytes": 343469,
+      "sha256": "57702877ea1b2b888d4331abedd0979078188a2532ffdf856dbcd5c0b19bfc4f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2004_ext.csv": {
+      "bytes": 345050,
+      "sha256": "a3c7bae0193df241ca24ad25f0b02763ecd2cba411d5013de25fe122c0915f03"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2005_ext.csv": {
+      "bytes": 344341,
+      "sha256": "9b2b5aec83ea4c59fabe0dda17d25c8852a03a080b8065d0bdc11b8ec1a72797"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2006_ext.csv": {
+      "bytes": 345456,
+      "sha256": "700adf414d95f4824985bd89285f4a68e0c5bb45d9d40852c047ede5d4336b04"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2007_ext.csv": {
+      "bytes": 345402,
+      "sha256": "2fb796f2cd1e82596edf9b5a260ea4066019a535b3886558e4903f405a49a8a6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2008_ext.csv": {
+      "bytes": 344292,
+      "sha256": "6afb38a8116d15bb9c734e43dfb2da8bcd5d9b93e8d0e62fef987f7ef625eb81"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2009_ext.csv": {
+      "bytes": 342427,
+      "sha256": "447f86a1a03e001300612be4a3a998288cd59854f4ccbfd7d61a377627e2c9a8"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2010_ext.csv": {
+      "bytes": 344596,
+      "sha256": "c857bf5e240e664fcf2ddeff6eef2454cdcf9d66e6a756c7d971362466bd67c4"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2011_ext.csv": {
+      "bytes": 345666,
+      "sha256": "227f85861462a7e5c2def1a2174172a3e9ac15a0d1b08a9eb9e45533156a3670"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2012_ext.csv": {
+      "bytes": 347374,
+      "sha256": "5fa02d50cd20931fdbaf733bc0cd4c53106184e7c4dcd6047a35dd762d6fee42"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2013_ext.csv": {
+      "bytes": 343425,
+      "sha256": "84b763934fb746052e864a00b2ce7559d64f0b363b2539849b58c6a0339065ce"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2014_ext.csv": {
+      "bytes": 344564,
+      "sha256": "e65b907575210e010c85c54a24d7550492689cb16270455a9e8432bfeb5409cd"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2015_ext.csv": {
+      "bytes": 345817,
+      "sha256": "5d51c15cbd2e5d1f4dc190c23ae427ceecc382036fe4c417955a91372cd8cab6"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2016_ext.csv": {
+      "bytes": 344873,
+      "sha256": "60869f38dbbd546dd0e1ae330f44739cae1bdc0df8bfb37cb984eac0852bf63d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2017_ext.csv": {
+      "bytes": 343695,
+      "sha256": "282dc266636577ab922199d9a9db5b4ae488aa02da7fbf3e015069c68f309f48"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2018_ext.csv": {
+      "bytes": 345043,
+      "sha256": "0660f168cc5eb5e929080dae4512df30a0c3867db365c3d2e7940c1c9ceedef2"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2019_ext.csv": {
+      "bytes": 344686,
+      "sha256": "c7e523e0c127eaca40df8697ca354893ccbc1c09e2645df998f4fabfe820ef5d"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2020_ext.csv": {
+      "bytes": 344446,
+      "sha256": "4dd2ca658eecefee26cd816930d8d6187abb29775bc94b975c19760545e02e40"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2021_ext.csv": {
+      "bytes": 342128,
+      "sha256": "0636f5c722e9b85223661a1543a1a8f4415b208b08f23b7bd5282318db5eff08"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2022_ext.csv": {
+      "bytes": 344121,
+      "sha256": "6332c4fd4e53d3a84470b7e31d7677c1b3586d898f7e7715c59dfc4db08b4217"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2023_ext.csv": {
+      "bytes": 341775,
+      "sha256": "4d5ed1f7811bc105b56f588e3d556df9ecdac53eec647de91ab183a50c5399b4"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2001_2024_ext.csv": {
+      "bytes": 342696,
+      "sha256": "495612e2f43d536621971911486a7c56e817b9b1d69db14aa20c3cba68abf674"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2012_ext.csv": {
+      "bytes": 308377,
+      "sha256": "f56400d70bcf826886b47e46bb02d96e35b9977e46b7310abd5bc6d18731ce28"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2013_ext.csv": {
+      "bytes": 304420,
+      "sha256": "1c7a9979052ef97830343e4d97f431a4bfa3f1c5e2d2c954f696819550871944"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2014_ext.csv": {
+      "bytes": 305480,
+      "sha256": "277b49674110ba7b281d833003cd0cc2275fbf449526ca0ea8aa50aa903e2719"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2015_ext.csv": {
+      "bytes": 306831,
+      "sha256": "cfadc3455fe7e0148709a3866e58c554092c6dc7892c8d978243fb69cde7c46c"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2016_ext.csv": {
+      "bytes": 305832,
+      "sha256": "30d120192e008ad9a6a4e78c8ae55d6169c628f218287bdac15ce752ebf7fbd3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2017_ext.csv": {
+      "bytes": 304662,
+      "sha256": "ddd4ee4f6a934458743ae13db188995e61e0c02ac5457925bfb3aa36913cfe36"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2018_ext.csv": {
+      "bytes": 306030,
+      "sha256": "9e970a88149259bc0cf96cef07a6258e3045c8813c6f43d64d2eaae01a7c039f"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2019_ext.csv": {
+      "bytes": 305693,
+      "sha256": "1f696a02a151d8dbc68f133f22ebe9b71ad9dfb8b3c4f5f42ffe5a1088c1fa94"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2020_ext.csv": {
+      "bytes": 305471,
+      "sha256": "2c558f98242aff51ae2e79abceb04df827066c9e63ea9470ae2a4c2ea05241b5"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2021_ext.csv": {
+      "bytes": 303127,
+      "sha256": "0c5dd53173b610e96183984d6495d23549310d6351c74ff7b079a98cd3e2409a"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2022_ext.csv": {
+      "bytes": 305106,
+      "sha256": "22d637b97df4efff0a86107933cc4cbd9f169ca5787e5ade88cd7e335f6b6fee"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2023_ext.csv": {
+      "bytes": 302759,
+      "sha256": "ebdcfdbf65bb95a93a14e87de1079f26d86052cb8d0e947910430d18bb4ccca3"
+    },
+    "RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/rp1_ba_district_monthly_c3_TZ_BA2012_2024_ext.csv": {
+      "bytes": 303678,
+      "sha256": "20122148e8282ed166fe16ce3a7e89ba1758ee8186800b9da2aa9116195d3423"
+    },
+    "geo_data_prep/data/raw/aoi/gha_admin0.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "geo_data_prep/data/raw/aoi/gha_admin0.dbf": {
+      "bytes": 1739,
+      "sha256": "f0ab5ff0277b0266026394951a4390e91bbf92685b50341a23ea6838904cf3b9"
+    },
+    "geo_data_prep/data/raw/aoi/gha_admin0.prj": {
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    "geo_data_prep/data/raw/aoi/gha_admin0.shp": {
+      "bytes": 70044,
+      "sha256": "0b0f0e5f7f68e1ed137f425c8c0d53268b4393e2fb0af3266aef5684d3e3b825"
+    },
+    "geo_data_prep/data/raw/aoi/gha_admin0.shx": {
+      "bytes": 108,
+      "sha256": "a0fe7a49c932432ceab2d201756ac5e6f261dcafd4d0c40369ed947a9e8d57d2"
+    },
+    "geo_data_prep/data/raw/districts/gha_admin2.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "geo_data_prep/data/raw/districts/gha_admin2.dbf": {
+      "bytes": 460806,
+      "sha256": "6055e69a88383ab7da0ccb18b9c46377e599b9fc12851c0520c3e5441301232c"
+    },
+    "geo_data_prep/data/raw/districts/gha_admin2.prj": {
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    "geo_data_prep/data/raw/districts/gha_admin2.shp": {
+      "bytes": 1227360,
+      "sha256": "b6489e63e44c74a3b98aeef8c24d08c0c843297aceeef3cbf0dbf7ff2c7c524f"
+    },
+    "geo_data_prep/data/raw/districts/gha_admin2.shx": {
+      "bytes": 2180,
+      "sha256": "6f7fedbc31edee918f5e3f221a1fe357c3a1c7e277662567f4ec707ea385be25"
+    },
+    "geo_data_prep/data/raw/reporting/acz.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "geo_data_prep/data/raw/reporting/acz.dbf": {
+      "bytes": 1335,
+      "sha256": "dd60c0adb1367622278de5321550cc7123b0069b9a3e615077c98f126ebff74b"
+    },
+    "geo_data_prep/data/raw/reporting/acz.prj": {
+      "bytes": 401,
+      "sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b"
+    },
+    "geo_data_prep/data/raw/reporting/acz.shp": {
+      "bytes": 218404,
+      "sha256": "467a8533ba747b366e7e5b5bb8c45bef3800c91854dc24c8ada58fac477ca2b2"
+    },
+    "geo_data_prep/data/raw/reporting/acz.shx": {
+      "bytes": 140,
+      "sha256": "f86936db71eaf7b13cc2b9614c9fa5ec6e4a4a8cd8e02109a536fc2493fcdde7"
+    },
+    "geo_data_prep/data/raw/reporting/districts_within_acz.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "geo_data_prep/data/raw/reporting/districts_within_acz.dbf": {
+      "bytes": 137830,
+      "sha256": "73d29ed442202717daf8bd85c9f1ca7cbf3879176f3c55508e699db7f025302d"
+    },
+    "geo_data_prep/data/raw/reporting/districts_within_acz.prj": {
+      "bytes": 401,
+      "sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b"
+    },
+    "geo_data_prep/data/raw/reporting/districts_within_acz.shp": {
+      "bytes": 1227360,
+      "sha256": "2c8db641c5c8e636147d6ea89d2237f0952f84b297386e052f28b1a94f090adb"
+    },
+    "geo_data_prep/data/raw/reporting/districts_within_acz.shx": {
+      "bytes": 2180,
+      "sha256": "a241e572c675688e316131ff4a5f1098450ac5b54c424124095f8aab66896beb"
+    },
+    "geo_data_prep/data/raw/zones/Agro_climatic_zone.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "geo_data_prep/data/raw/zones/Agro_climatic_zone.dbf": {
+      "bytes": 1275,
+      "sha256": "fa6322e526de4f0ddd421dd43b76f020079b481919cafcd535990cca741cc507"
+    },
+    "geo_data_prep/data/raw/zones/Agro_climatic_zone.prj": {
+      "bytes": 401,
+      "sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b"
+    },
+    "geo_data_prep/data/raw/zones/Agro_climatic_zone.shp": {
+      "bytes": 218404,
+      "sha256": "b5e95136539e3da7765c295e43eb8afc0e547e04263dc13439232d176da4a309"
+    },
+    "geo_data_prep/data/raw/zones/Agro_climatic_zone.shx": {
+      "bytes": 140,
+      "sha256": "c4bda44b4d6ad488cbd739ebb0125042c1ff3c4b8cf740b323321be697f6b80c"
+    },
+    "geo_data_prep/data/raw/zones/Agro_ecological_zone.cpg": {
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "geo_data_prep/data/raw/zones/Agro_ecological_zone.dbf": {
+      "bytes": 922,
+      "sha256": "ff0d0cca8927c82f82608f405e741f5f33360a06b98bed77cde693995cbe2173"
+    },
+    "geo_data_prep/data/raw/zones/Agro_ecological_zone.prj": {
+      "bytes": 401,
+      "sha256": "c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b"
+    },
+    "geo_data_prep/data/raw/zones/Agro_ecological_zone.shp": {
+      "bytes": 99980,
+      "sha256": "e730a8b70f41335c5e4d8e9df78deca76c5d385c734510fea125b12cd77c8b4f"
+    },
+    "geo_data_prep/data/raw/zones/Agro_ecological_zone.shx": {
+      "bytes": 156,
+      "sha256": "b545f7323ca60beaea037326ae69922932ed474917f5f4b2442139e3d2b2d9cd"
+    }
+  },
+  "schema": "rp1-source-input-inventory-v1"
+}

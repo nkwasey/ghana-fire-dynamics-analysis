@@ -1,0 +1,21 @@
+schema_version: 1
+# RP1 count/FRP preparation uses these two SP sensor families.
+years:
+  start: 2001
+  end: 2024
+sources: [MODIS_SP, VIIRS_SNPP_SP]
+country: Ghana
+acquisition:
+  method: area_api
+  bbox: [-3.6, 4.4, 1.6, 11.5]
+  batch_days: 5
+  allow_country_fallback: false
+geography: ../data/reference/geography
+downloads: ../data/raw/area_api
+output_root: ../out/runs
+run_id: rp1
+# Prefer FIRMS_MAP_KEY. An optional key_file must remain outside source releases.
+timeout_seconds: 120
+retries: 3
+api_batch_max_age_hours: 24
+refresh_api_batches: false

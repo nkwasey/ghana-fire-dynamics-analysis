@@ -1,0 +1,52 @@
+project_root: ".."
+inputs:
+  districts:
+    path: data/raw/districts/gha_admin2.shp
+    name_field: adm2_name
+  zones:
+    path: data/raw/zones/Agro_climatic_zone.shp
+    name_field: acz_name
+    code_mapping:
+      Coastal Zone: CZ
+      Forest Zone: FZ
+      Guinea Savannah: GS
+      Sudan Savannah: SS
+      Transition Zone: TZ
+  national:
+    path: data/raw/aoi/gha_admin0.shp
+crs:
+  working: EPSG:32630
+  area: EPSG:32630
+  output: EPSG:4326
+  analysis: EPSG:32630
+# Verify raw-derived reporting polygons before publishing the approved shapefile bytes.
+reporting:
+  enabled: true
+  directory: data/raw/reporting
+  coordinate_tolerance_m: 1.0e-6
+  overlap_tolerance: 1.0e-10
+  sha256:
+    acz.cpg: 3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824
+    acz.dbf: dd60c0adb1367622278de5321550cc7123b0069b9a3e615077c98f126ebff74b
+    acz.prj: c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b
+    acz.shp: 467a8533ba747b366e7e5b5bb8c45bef3800c91854dc24c8ada58fac477ca2b2
+    acz.shx: f86936db71eaf7b13cc2b9614c9fa5ec6e4a4a8cd8e02109a536fc2493fcdde7
+    districts_within_acz.cpg: 3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824
+    districts_within_acz.dbf: 73d29ed442202717daf8bd85c9f1ca7cbf3879176f3c55508e699db7f025302d
+    districts_within_acz.prj: c05e9c2713f1e1ada3a79f092dbc1985fa624ec7a3d037fd9f6766e3c5820f8b
+    districts_within_acz.shp: 2c8db641c5c8e636147d6ea89d2237f0952f84b297386e052f28b1a94f090adb
+    districts_within_acz.shx: a241e572c675688e316131ff4a5f1098450ac5b54c424124095f8aab66896beb
+assignment:
+  tie_tolerance: 1.0e-12
+  warning_share: 0.5
+  warning_margin: 0.05
+qa:
+  # Absolute area tolerance for numerical diagnostics, in square metres.
+  area_tolerance_m2: 0.0001
+outputs:
+  root: out
+  splits: true
+  plots: true
+expected:
+  districts: 260
+  zones: 5

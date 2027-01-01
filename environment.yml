@@ -1,0 +1,37 @@
+name: ghana-fire-dynamics
+channels:
+  - conda-forge
+
+dependencies:
+  - python>=3.13,<3.14
+  - pip
+  - numpy>=1.24,<3
+  - pandas>=2,<3
+  - scipy>=1.11,<2
+  - matplotlib>=3.8,<4
+  - statsmodels>=0.14,<0.15
+  - geopandas>=1,<2
+  - shapely>=2,<3
+  - pyproj>=3.5,<4
+  - fiona>=1.9,<2
+  - pyogrio
+  - pyyaml>=6,<7
+  - pydantic>=2,<3
+  - jsonschema>=4,<5
+  - typer>=0.12,<1
+  - rich>=13,<14
+  - nbformat>=5,<6
+  - nbclient>=0.10,<1
+  - ipykernel>=6,<8
+  - ipython
+  - jupyterlab>=4,<5
+  - pytest>=7,<10
+  - markdown-it-py>=3,<5  # Documentation-link collection in the full test suite.
+  - nodejs>=24,<25  # Pinned c3 source qualification; CSV processing is local.
+  - pypdf>=5,<7
+  - pillow>=10,<13
+  - python-build>=1,<2
+  - setuptools>=77.0.0
+  - wheel
+  - requests>=2.31,<3
+  - pyshp>=2.3,<4

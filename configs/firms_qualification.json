@@ -1,0 +1,162 @@
+{
+  "schema": "obj1-firms-qualification-v1",
+  "workflow": "configs/workflow_firms_area_2024.json",
+  "control_workflow": "configs/workflow.json",
+  "expected_units": {
+    "district": 260,
+    "acz": 5
+  },
+  "probes": [
+    [
+      "MODIS_SP",
+      "2001-01-01",
+      "2001-01-05"
+    ],
+    [
+      "MODIS_SP",
+      "2017-12-31",
+      "2017-12-31"
+    ],
+    [
+      "MODIS_SP",
+      "2018-01-01",
+      "2018-01-05"
+    ],
+    [
+      "MODIS_SP",
+      "2022-12-31",
+      "2022-12-31"
+    ],
+    [
+      "MODIS_SP",
+      "2023-01-01",
+      "2023-01-05"
+    ],
+    [
+      "VIIRS_SNPP_SP",
+      "2012-01-20",
+      "2012-01-31"
+    ],
+    [
+      "VIIRS_SNPP_SP",
+      "2012-02-01",
+      "2012-02-05"
+    ],
+    [
+      "VIIRS_SNPP_SP",
+      "2017-02-18",
+      "2017-02-18"
+    ],
+    [
+      "VIIRS_SNPP_SP",
+      "2024-12-20",
+      "2024-12-20"
+    ],
+    [
+      "VIIRS_SNPP_SP",
+      "2024-12-19",
+      "2024-12-23"
+    ],
+    [
+      "MODIS_SP",
+      "2024-01-01",
+      "2024-01-31"
+    ],
+    [
+      "VIIRS_SNPP_SP",
+      "2024-01-01",
+      "2024-01-31"
+    ]
+  ],
+  "diagnostics": [
+    {
+      "date": "2017-02-18",
+      "time": "1409",
+      "latitude": 7.33464,
+      "longitude": -2.08456,
+      "confidence": "n",
+      "area_mw": [
+        6.12,
+        6.3
+      ],
+      "expected_intervals": 1
+    },
+    {
+      "date": "2024-12-20",
+      "time": "1307",
+      "latitude": 7.74686,
+      "longitude": -1.26552,
+      "confidence": "n",
+      "area_mw": [
+        0
+      ],
+      "expected_intervals": 2
+    },
+    {
+      "date": "2024-12-20",
+      "time": "1307",
+      "latitude": 7.76824,
+      "longitude": -0.50343,
+      "confidence": "l",
+      "area_mw": [
+        0
+      ],
+      "expected_intervals": 2
+    },
+    {
+      "date": "2024-12-20",
+      "time": "1307",
+      "latitude": 7.83139,
+      "longitude": -0.05644,
+      "confidence": "n",
+      "area_mw": [
+        0
+      ],
+      "expected_intervals": 2
+    },
+    {
+      "date": "2024-12-20",
+      "time": "1307",
+      "latitude": 7.83504,
+      "longitude": -0.05702,
+      "confidence": "n",
+      "area_mw": [
+        0
+      ],
+      "expected_intervals": 2
+    },
+    {
+      "date": "2024-12-20",
+      "time": "1307",
+      "latitude": 7.89885,
+      "longitude": 0.3718,
+      "confidence": "n",
+      "area_mw": [
+        0
+      ],
+      "expected_intervals": 2
+    },
+    {
+      "date": "2024-12-20",
+      "time": "1307",
+      "latitude": 7.90149,
+      "longitude": 0.34199,
+      "confidence": "l",
+      "area_mw": [
+        0
+      ],
+      "expected_intervals": 2
+    },
+    {
+      "date": "2024-12-20",
+      "time": "1307",
+      "latitude": 7.9057,
+      "longitude": 0.34551,
+      "confidence": "n",
+      "area_mw": [
+        0
+      ],
+      "expected_intervals": 2
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+schema_version: rp1-analysis-v1
+run_root: out/runs
+latest_run_pointer: out/latest_run
+sections:
+- 00_scaffold
+- 01_rq1_spatial_scale
+- 02_rq2_temporal_robustness
+- 03_rq3_observability
+- 04_secondary_concentration
+- 90_integrated
+- 99_closeout
+output_families:
+- tables
+- figures
+- figure_data
+- manifests
+- logs
+- evidence
+filename_policy:
+  allowed_pattern: ^[A-Za-z0-9][A-Za-z0-9._-]*$
+  collision_policy: error
+  deterministic_names: true
+write_policy:
+  atomic_writes: true
+  encoding: utf-8
+  newline: lf
+  json_sort_keys: true
+  csv_lineterminator: lf
+hashing:
+  algorithm: sha256
+  hash_generated_outputs: true
+csv_column_orders:
+  provenance_input_inventory:
+  - path
+  - sha256
+  - size_bytes
+  - mtime_ns
+  output_hash_inventory:
+  - path
+  - sha256
+  - size_bytes
+  realised_run_manifest:
+  - schema_version
+  - config_sha256
+  - methods_spec_sha256
+  - data_sha256
+  - realised_sample_sizes
+  - rq2_realised_bandwidth
+  - realised_permutation_counts
+  - rq3_design_columns
+  - factor_references
+  - rq3_transformations
+  - rq3_reporting_roles
+  - spatial_weight_parameters
+  - satscan_parameter_hashes
+publication_outputs:
+  tables:
+  - id: T1
+    rq: INTEGRATED_RQ1_RQ2
+    title: ACZ fire-regime summary
+    role: manuscript
+    family_id: T1
+    evidence_class: PRIMARY_AND_DESCRIPTIVE
+    builder: dataframe_csv
+    source_attribute: table1_acz_summary
+    required_columns:
+    - parent_code
+    - parent_name
+    - direct_long_run_rate
+    - district_rate_median
+    - district_rate_iqr
+    - district_rate_gini
+    - circular_mean_month
+    - mean_resultant_length
+    requires_results_validated: false
+    builder_options: {}
+  - id: T2
+    rq: RQ3
+    title: RQ3 marginal model
+    role: manuscript
+    family_id: T2
+    evidence_class: PRIMARY_INFERENCE
+    builder: dataframe_csv
+    source_attribute: table2_rq3_model
+    required_columns:
+    - term
+    - predictor_role
+    - beta
+    - corrected_se
+    - adjusted_or
+    - or_lower_95
+    - or_upper_95
+    - p
+    requires_results_validated: false
+    builder_options:
+      row_count: 3
+      focal_effects_per_doubling: true
+      factor_coefficients_destination: S5
+      row_selector: all_configured_continuous_predictors
+  - id: T3
+    rq: SECONDARY
+    title: Significant SaTScan clusters
+    role: manuscript
+    family_id: T3
+    evidence_class: SECONDARY_INFERENCE
+    builder: dataframe_csv
+    source_attribute: table3_satscan_clusters
+    required_columns:
+    - product
+    - model
+    - cluster_rank
+    - district_membership
+    - start_month
+    - end_month
+    - observed
+    - expected
+    - conditional_expected
+    - observed_expected_ratio
+    - relative_risk
+    - log_likelihood_ratio
+    - test_statistic
+    - test_statistic_type
+    - p_value
+    - p_value_report
+    requires_results_validated: true
+    builder_options:
+      stp_relative_risk: not_applicable
+      genuine_external_results_required: true
+  - id: S1
+    rq: GENERAL
+    title: Data populations and eligibility
+    role: supplementary
+    family_id: S1
+    evidence_class: DATA_AUTHORITY
+    builder: dataframe_csv
+    source_attribute: supplement_s1_populations
+    required_columns:
+    - population_id
+    - source_population
+    - units
+    - rows
+    - start
+    - end
+    - eligibility_rule
+    - exclusion_reason
+    requires_results_validated: false
+    builder_options: {}
+  - id: S2
+    rq: RQ1
+    title: District RQ1 metrics
+    role: supplementary
+    family_id: S2
+    evidence_class: DESCRIPTIVE
+    builder: dataframe_csv
+    source_attribute: supplement_s2_district_rq1
+    required_columns:
+    - unit_id
+    - unit_name
+    - parent_code
+    - parent_name
+    - dominant_overlap_share
+    - long_run_rate
+    - district_departure
+    - circular_mean_month
+    - mean_resultant_length
+    requires_results_validated: false
+    builder_options: {}
+  - id: S3
+    rq: RQ1
+    title: Global and Local Moran diagnostics
+    role: supplementary
+    family_id: S3
+    evidence_class: PRIMARY_INFERENCE
+    builder: dataframe_csv
+    source_attribute: supplement_s3_spatial
+    required_columns:
+    - record_type
+    - unit_id
+    - global_morans_i
+    - global_permutation_p
+    - local_morans_i
+    - local_raw_p
+    - local_bh_q
+    - local_class
+    - island
+    - n_effective
+    - permutations
+    - random_seed
+    requires_results_validated: false
+    builder_options:
+      global_rows: 1
+  - id: S4
+    rq: RQ2
+    title: Annual RQ2 rates and studentised-permutation authority
+    role: supplementary
+    family_id: S4
+    evidence_class: PRIMARY_INFERENCE
+    builder: dataframe_csv
+    source_attribute: supplement_s4_rq2
+    required_columns:
+    - parent_code
+    - parent_name
+    - year
+    - annual_rate
+    - sen_slope
+    - u_n
+    - long_run_variance
+    - t_n
+    - realised_bandwidth
+    - permutation_count
+    - seed
+    - raw_p
+    - bh_q
+    requires_results_validated: false
+    builder_options:
+      years_per_acz: 24
+  - id: S5
+    rq: RQ3
+    title: RQ3 correspondence, diagnostics, coefficients and standardised probabilities
+    role: supplementary
+    family_id: S5
+    evidence_class: PRIMARY_INFERENCE_AND_DIAGNOSTIC
+    builder: dataframe_csv
+    source_attribute: supplement_s5_rq3
+    required_columns:
+    - record_type
+    - scope
+    - parent_code
+    - parent_name
+    - state
+    - count
+    - denominator_n
+    - proportion
+    - month
+    - y1
+    - y0
+    - term
+    - term_role
+    - beta
+    - corrected_se
+    - z
+    - p
+    - adjusted_or
+    - or_lower_95
+    - or_upper_95
+    - diagnostic_name
+    - diagnostic_value
+    - comparison_variable
+    - correlation
+    - vif
+    - predictor_id
+    - quantile
+    - raw_quantile_value
+    - transformed_quantile_value
+    - standardised_probability
+    - n
+    - districts
+    - estimator
+    - working_structure
+    - covariance_method
+    - reference_distribution
+    requires_results_validated: false
+    builder_options:
+      full_factor_coefficients: true
+      standardised_probability_cis: false
+  - id: S6
+    rq: SECONDARY
+    title: Complete SaTScan output and execution authority
+    role: supplementary
+    family_id: S6
+    evidence_class: SECONDARY_INFERENCE
+    builder: dataframe_csv
+    source_attribute: supplement_s6_satscan
+    required_columns:
+    - record_type
+    - model_id
+    - product
+    - model
+    - cluster_rank
+    - unit_id
+    - unit_name
+    - start_month
+    - end_month
+    - observed
+    - expected
+    - conditional_expected
+    - observed_expected_ratio
+    - relative_risk
+    - log_likelihood_ratio
+    - test_statistic
+    - test_statistic_type
+    - p_value
+    - p_value_report
+    - parameter_name
+    - parameter_value
+    - anchor_method
+    - x
+    - y
+    - file_role
+    - file_path
+    - sha256
+    requires_results_validated: true
+    builder_options:
+      genuine_external_results_required: true
+      parameter_files_required: true
+      coordinate_provenance_required: true
+  - id: QA_C3_EVIDENCE
+    rq: INTEGRATED_RQ1_RQ2
+    title: c3 result admission and visible evidence record counts
+    role: internal_authority
+    family_id: c3_input_evidence
+    evidence_class: DATA_AUTHORITY
+    builder: dataframe_csv
+    source_attribute: c3_evidence_summary
+    required_columns:
+    - level
+    - family
+    - year
+    - month
+    - ba_status
+    - ba_coverage_status
+    - rows
+    - primary_usable_rows
+    - withheld_rows
+    - scenario_zero_rows
+    - explicit_zero_evidence_rows
+    - positive_rows
+    requires_results_validated: false
+    builder_options: {}
+  - id: QA_C3_EXCLUSIONS
+    rq: INTEGRATED_RQ1_RQ2
+    title: c3 complete-window analytical eligibility
+    role: internal_authority
+    family_id: c3_input_evidence
+    evidence_class: DATA_AUTHORITY
+    builder: dataframe_csv
+    source_attribute: c3_population_exclusions
+    required_columns: [population, unit_id, eligible, exclusion_reasons]
+    requires_results_validated: false
+    builder_options: {}
+  - id: QA_C3_RECONCILIATION
+    rq: INTEGRATED_RQ1_RQ2
+    title: c3 comparable district and direct ACZ contributions
+    role: internal_authority
+    family_id: c3_input_evidence
+    evidence_class: DATA_AUTHORITY
+    builder: dataframe_csv
+    source_attribute: c3_reconciliation_eligibility
+    required_columns:
+    - field
+    - rows_compared
+    - not_comparable_rows
+    - incomplete_constituent_rows
+    - null_state_mismatches
+    - max_absolute_difference
+    - max_relative_difference
+    - absolute_tolerance
+    - relative_tolerance
+    - comparison_status
+    - passed
+    requires_results_validated: false
+    builder_options: {}
+
+  - id: QA_C3_DIAGNOSTICS
+    rq: INTEGRATED_RQ1_RQ2
+    title: c3 additive diagnostic reconciliation independent of primary withholding
+    role: internal_authority
+    family_id: c3_input_evidence
+    evidence_class: DATA_AUTHORITY
+    builder: dataframe_csv
+    source_attribute: c3_diagnostic_reconciliation
+    required_columns:
+    - family
+    - field
+    - rows_compared
+    - not_comparable_rows
+    - missing_constituent_rows
+    - withheld_constituent_rows
+    - withheld_acz_rows
+    - max_absolute_difference
+    - absolute_tolerance
+    - relative_tolerance
+    - comparison_status
+    - passed
+    requires_results_validated: false
+    builder_options: {}
+
+  - id: S7
+    rq: RQ1
+    title: District burnable support and mapped burned area
+    role: supplementary
+    family_id: S7
+    evidence_class: DESCRIPTIVE
+    builder: dataframe_csv
+    source_attribute: district_burnable_support
+    required_columns: [unit_id, unit_name, parent_id, parent_code, parent_name, baseline_eligible, baseline_exclusion_reason, fixed_burnable_union_km2, cumulative_mapped_ba_km2, cumulative_burned_pixel_cases, direct_parent_acz_rate, long_run_rate, district_departure, observed_years, positive_mapped_years, annual_rate_q25, annual_rate_median, annual_rate_q75, annual_rate_iqr, first_period_start_year, first_period_end_year, first_period_mean_rate, second_period_start_year, second_period_end_year, second_period_mean_rate]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S8
+    rq: RQ1
+    title: Distribution of fixed district burnable area
+    role: supplementary
+    family_id: S8
+    evidence_class: DESCRIPTIVE
+    builder: dataframe_csv
+    source_attribute: district_denominator_distribution
+    required_columns: [scope, parent_code, parent_name, candidate_districts, baseline_eligible_districts, zero_union_districts, undefined_union_districts, minimum_km2, p05_km2, q25_km2, median_km2, q75_km2, p95_km2, maximum_km2]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S9
+    rq: RQ1
+    title: Conditional district mapped-rate variability
+    role: supplementary
+    family_id: S9
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: district_rate_variability
+    required_columns: [unit_id, block_length_years, is_primary_block, lower_rate, upper_rate, interval_status, positive_mapped_years, interval_method, confidence_level, bootstrap_replications, seed, blocks_compared, lower_endpoint_span_rate, upper_endpoint_span_rate, primary_interval_width_rate, block_endpoint_materiality_fraction, material_endpoint_shift_threshold_rate, materially_block_sensitive]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S10
+    rq: RQ1
+    title: National burnable-support threshold sensitivity
+    role: supplementary
+    family_id: S10
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: district_threshold_national
+    required_columns: [scenario_id, minimum_fixed_union_km2, candidate_districts, baseline_eligible_districts, retained_districts, threshold_excluded_districts, retained_fixed_union_km2, removed_fixed_union_km2, removed_fixed_union_fraction, retained_burned_pixel_cases, removed_burned_pixel_cases, removed_burned_pixel_case_fraction, global_morans_i, global_raw_p, spatial_status, queen_edges, non_island_districts, island_districts, island_unit_ids, local_bh_family_size, global_permutations, local_permutations, permutation_seed, local_bh_alpha, local_hh_districts, local_ll_districts, local_hl_districts, local_lh_districts, local_ns_districts, common_district_local_class_changes]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S11
+    rq: RQ1
+    title: Zone dispersion by fixed burnable-support threshold
+    role: supplementary
+    family_id: S11
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: district_threshold_by_acz
+    required_columns: [scenario_id, minimum_fixed_union_km2, parent_id, parent_code, parent_name, direct_parent_acz_rate, district_count, district_rate_median, district_rate_q25, district_rate_q75, district_rate_iqr, district_rate_gini, departure_min, departure_p05, departure_median, departure_p95, departure_max, shared_departure_rank_change_count, max_abs_shared_departure_rank_change, screening_departure_rank_shift_count, max_abs_screening_departure_rank_shift]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S12
+    rq: RQ1
+    title: District membership and Local Moran sensitivity
+    role: supplementary
+    family_id: S12
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: district_threshold_by_unit
+    required_columns: [scenario_id, minimum_fixed_union_km2, unit_id, unit_name, parent_id, parent_code, parent_name, baseline_eligible, baseline_exclusion_reason, fixed_burnable_union_km2, cumulative_mapped_ba_km2, cumulative_burned_pixel_cases, direct_parent_acz_rate, long_run_rate, district_departure, included, exclusion_reason, local_morans_i, local_raw_p, local_bh_q, local_class, neighbour_count, spatial_status, baseline_local_class, local_class_changed, baseline_departure_rank, retained_baseline_departure_rank, retained_departure_rank, departure_rank_change_shared, departure_rank_shift_from_screening]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S13
+    rq: RQ2
+    title: Sen slope intervals and primary trend probabilities
+    role: supplementary
+    family_id: S13
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: trend_slope_intervals
+    required_columns: [parent_code, n_years, sen_slope, slope_unit, raw_p, bh_q, pointwise_interval_level, expected_block_length, interval_role, bootstrap_replicates, interval_lower, interval_upper, uncalibrated_lower, uncalibrated_upper, calibration_multiplier, worst_held_out_coverage, worst_held_out_coverage_lower_95, status]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S14
+    rq: RQ2
+    title: Slope-interval simulation calibration and validation
+    role: supplementary
+    family_id: S14
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: trend_interval_calibration
+    required_columns: [parent_code, noise_scenario, decline_fraction_per_decade, true_slope, sample, replicates, valid_fit_count, uncalibrated_coverage, calibrated_coverage, coverage_lower_95, coverage_upper_95, coverage_mcse, slope_bias, mean_interval_width, calibration_multiplier]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S15
+    rq: RQ2
+    title: Trend detectability and null diagnostics
+    role: supplementary
+    family_id: S15
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: trend_detectability
+    required_columns: [noise_scenario, effect_pattern, target_zone, parent_code, decline_fraction_per_decade, injected_slope, replicates, raw_rejection_count, raw_rejection, raw_rejection_lower_95, raw_rejection_upper_95, bh_rejection_count, bh_rejection, bh_rejection_lower_95, bh_rejection_upper_95, bh_rejection_mcse, bh_bank_min, bh_bank_max, bh_bank_lower_95_min, family_any_bh_rejection, family_any_bh_rejection_lower_95, family_any_bh_rejection_upper_95, family_any_bh_rejection_mcse, family_fdr, family_fdr_mcse, variance_floor_fraction]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S16
+    rq: RQ2
+    title: Trend detectability target attainment
+    role: supplementary
+    family_id: S16
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: trend_detectability_summary
+    required_columns: [noise_scenario, effect_pattern, target_zone, parent_code, target_power, status, sustained_decline_fraction_per_decade, sustained_slope, maximum_tested_decline_fraction_per_decade, maximum_tested_decline_slope, peak_bh_detection, peak_slope, estimated_nonmonotone]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S17
+    rq: RQ2
+    title: Realised trend simulation settings
+    role: supplementary
+    family_id: S17
+    evidence_class: DATA_AUTHORITY
+    builder: dataframe_csv
+    source_attribute: trend_simulation_settings
+    required_columns: [settings_json]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S18
+    rq: RQ3
+    title: VIIRS confidence-class counts on paired support
+    role: supplementary
+    family_id: S18
+    evidence_class: DESCRIPTIVE
+    builder: dataframe_csv
+    source_attribute: viirs_confidence_counts
+    required_columns: [summary_scope, parent_code, parent_name, month, paired_district_months, paired_districts, low_detections, nominal_detections, high_detections, nominal_high_detections, all_confidence_detections, detection_share_denominator, low_detection_share_pct, nominal_detection_share_pct, high_detection_share_pct]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S19
+    rq: RQ3
+    title: Paired correspondence by VIIRS confidence policy
+    role: supplementary
+    family_id: S19
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: viirs_confidence_correspondence
+    required_columns: [summary_scope, parent_code, parent_name, month, paired_district_months, paired_districts, confidence_policy, viirs_detections, both_zero, mcd64a1_positive_viirs_zero, viirs_positive_mcd64a1_zero, both_positive, both_zero_pct_paired, mcd64a1_positive_viirs_zero_pct_paired, viirs_positive_mcd64a1_zero_pct_paired, both_positive_pct_paired, viirs_positive_district_months, viirs_positive_districts, mcd64a1_absent_viirs_positive_districts, mcd64a1_present_viirs_positive_districts, mcd64a1_absence_pct_given_viirs_positive, mcd64a1_absence_delta_pp_vs_nominal_high, viirs_positive_added_vs_nominal_high, viirs_positive_lost_vs_nominal_high, minority_outcome_district_months, no_viirs_positive_rows, single_ba_outcome_among_positives, viirs_positive_count_below_10, minority_outcome_count_below_10]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S20
+    rq: RQ3
+    title: VIIRS annual source and processing receipts
+    role: supplementary
+    family_id: S20
+    evidence_class: DATA_AUTHORITY
+    builder: dataframe_csv
+    source_attribute: viirs_confidence_source_receipts
+    required_columns: [year, archive_source, processing, platform, archive_product_version, input_profile, archive_checked_start, archive_checked_end, archive_partial_year, vegetation_type, count_population, primary_count_classes, frp_classes, configuration_sha256, preparation_manifest_path, preparation_manifest_sha256, preparation_summary_path, preparation_summary_sha256, canonical_count_path, canonical_count_sha256, canonical_frp_path, canonical_frp_sha256, aggregate_summary_path, aggregate_summary_sha256, stage2_monthly_panel_path, stage2_monthly_panel_sha256]
+    requires_results_validated: false
+    builder_options: {}
+  - id: S21
+    rq: SECONDARY
+    title: Restricted burned-area Poisson scan comparison
+    role: supplementary
+    family_id: S21
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: restricted_scan_summary
+    required_columns: [scenario_id, minimum_fixed_union_km2, p_value_threshold, primary_eligible_districts, sensitivity_eligible_districts, primary_significant_clusters, sensitivity_significant_clusters, excluded_districts_by_acz_json, primary_median_recurrence_common_districts, sensitivity_median_recurrence_common_districts, changed_recurrence_common_districts, primary_exposure_km2, restricted_exposure_km2, removed_exposure_km2, removed_exposure_fraction, primary_total_cases, restricted_total_cases, removed_total_cases, removed_case_fraction, matched_significant_windows, unmatched_primary_windows, unmatched_restricted_windows, window_match_rule]
+    requires_results_validated: true
+    builder_options:
+      requires_restricted_scan: true
+  - id: S22
+    rq: SECONDARY
+    title: Significant clusters in the restricted burned-area scan
+    role: supplementary
+    family_id: S22
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: restricted_scan_clusters
+    required_columns: [cluster_id, cluster_rank, centroid_location_id, centroid_x, centroid_y, radius, radius_max, start_date, end_date, n_locations, log_likelihood_ratio, test_statistic, test_statistic_type, p_value_report, p_value, case_count, expected_count, observed_expected_ratio, relative_risk]
+    requires_results_validated: true
+    builder_options:
+      requires_restricted_scan: true
+  - id: S23
+    rq: SECONDARY
+    title: District recurrence in the primary and restricted burned-area scans
+    role: supplementary
+    family_id: S23
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: restricted_scan_recurrence
+    required_columns: [location_id, unit_id, unit_name, parent_code, fixed_ba2001_support_km2, retained, primary_cluster_count, sensitivity_cluster_count, cluster_count_change]
+    requires_results_validated: true
+    builder_options:
+      requires_restricted_scan: true
+  - id: S24
+    rq: SECONDARY
+    title: Matched significant windows in the primary and restricted burned-area scans
+    role: supplementary
+    family_id: S24
+    evidence_class: SENSITIVITY
+    builder: dataframe_csv
+    source_attribute: restricted_scan_window_comparison
+    required_columns: [match_status, primary_cluster_id, restricted_cluster_id, primary_rank, restricted_rank, rank_change, primary_start_month, primary_end_month, restricted_start_month, restricted_end_month, primary_duration_months, restricted_duration_months, overlap_months, primary_full_districts, primary_shared_districts, restricted_districts, shared_district_intersection, shared_district_jaccard, primary_leading_window, restricted_leading_window, primary_observed, restricted_observed, observed_change, primary_expected, restricted_expected, expected_change, primary_observed_expected_ratio, restricted_observed_expected_ratio, observed_expected_ratio_change, primary_relative_risk, restricted_relative_risk, relative_risk_change, primary_log_likelihood_ratio, restricted_log_likelihood_ratio, log_likelihood_ratio_change, primary_p_value, restricted_p_value, p_value_change]
+    requires_results_validated: true
+    builder_options:
+      requires_restricted_scan: true
+  - id: S25
+    rq: RQ1
+    title: Reviewer district-name crosswalk and declared burned-area authority
+    role: supplementary
+    family_id: S25
+    evidence_class: DIAGNOSTIC
+    builder: dataframe_csv
+    source_attribute: district_proof_crosswalk
+    required_columns: [proof_id, proof_page, proof_district_name, unit_id, unit_name, parent_code, fixed_burnable_union_km2, long_run_rate, district_departure, baseline_departure_rank]
+    requires_results_validated: false
+    builder_options: {}
+  figure_formats:
+  - png
+  - pdf
+  registries:
+  - publication_output_registry.json
+  - figure_source_registry.json
+  - realised_run_manifest.json
+secondary_outputs:
+- id: rq1_long_run_district_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: district_scale_authority
+  requires_results_validated: false
+- id: rq1_local_moran_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: local_moran_authority
+  requires_results_validated: false
+- id: rq2_annual_series_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: annual_acz_series
+  requires_results_validated: false
+- id: rq3_paired_four_state_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: paired_four_state_source
+  requires_results_validated: false
+- id: rq3_model_population_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: model_population_source
+  requires_results_validated: false
+- id: rq3_design_metadata_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: design_metadata
+  requires_results_validated: false
+- id: rq3_factor_outcome_count_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: factor_outcome_counts
+  requires_results_validated: false
+- id: rq3_cluster_outcome_count_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: cluster_outcome_counts
+  requires_results_validated: false
+- id: rq3_predictor_vif_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: predictor_vif
+  requires_results_validated: false
+- id: rq3_full_coefficient_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: full_coefficient_source
+  requires_results_validated: false
+- id: rq3_standardised_probability_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: standardised_probability_source
+  requires_results_validated: false
+- id: secondary_location_authority
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: location_authority
+  requires_results_validated: false
+- id: realised_run_manifest
+  output_type: manifest
+  role: internal_authority
+  builder: json_manifest
+  source_attribute: realised_run_metadata
+  requires_results_validated: false
+- id: secondary_scan_specification_registry
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: scan_specification_registry
+  requires_results_validated: false
+- id: secondary_input_audit
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: input_audit
+  requires_results_validated: false
+- id: secondary_run_registry
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: secondary_run_registry
+  requires_results_validated: false
+- id: secondary_output_registry
+  output_type: table
+  role: internal_authority
+  builder: dataframe_csv
+  source_attribute: secondary_output_registry
+  requires_results_validated: false
+- id: secondary_external_execution_status
+  output_type: manifest
+  role: internal_authority
+  builder: json_manifest
+  source_attribute: external_execution_status
+  requires_results_validated: false

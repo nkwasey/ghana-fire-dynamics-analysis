@@ -1,0 +1,37 @@
+# Normalise line endings for text files
+* text=auto eol=lf
+
+# Source and documentation
+*.py text eol=lf
+*.js text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+
+# Binary / geospatial artefacts
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.shp binary
+*.shx binary
+*.dbf binary
+*.gpkg binary
+*.tif binary
+*.tiff binary
+*.feather binary
+*.parquet binary
+*.xlsx binary
+# Preserve the source bytes used in geographic, scientific and test manifests.
+geo_data_prep/data/raw/** -text
+RP1_Project/rp1_firms_archive/data/reference/** -text
+RP1_Project/rp1_gee_ba_scripts/downloads/c3_release/** -text
+RP1_Project/rp1_analysis/tests/fixtures/** -text
+*.cmd -text
